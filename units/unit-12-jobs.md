@@ -1,0 +1,161 @@
+# Unit 12 · Jobs & Occupations — 工作与岗位
+
+> 🎯 **学习目标**：掌握各种职业名称、性格与职业匹配、岗位描述等词汇。
+
+---
+
+## 📋 核心词汇表
+
+| # | 单词 / 词组 | 词性 | 含义 | 中文谐音 |
+|---|-----------|------|------|----------|
+| 1 | **compatibility** | n. | 兼容性，适合度 | 康拍特必力提 |
+| 2 | **occupation** | n. | 职业 | 奥克优配申 |
+| 3 | **personalities** | n. | 性格，个性 | 波瑟那力提斯 |
+| 4 | **accountant** | n. | 会计师 | 阿康腾特 |
+| 5 | **bank clerk** | n.phr. | 银行职员 | 班克 克乐克 |
+| 6 | **factory worker** | n.phr. | 工厂工人 | 发克特瑞 窝克 |
+| 7 | **designer** | n. | 设计师 | 迪赞格 |
+| 8 | **salesperson** | n. | 销售人员 | 塞尔斯波森 |
+| 9 | **conventional** | adj. | 传统的，保守的 | 肯外申恩 |
+| 10 | **educates** | v. | 教育 | 艾菊艾茨 |
+| 11 | **assembles** | v. | 组装 | 阿森波兹 |
+| 12 | **organizes** | v. | 组织 | 奥根艾兹 |
+| 13 | **financial** | adj. | 金融的 | 发奈申 |
+| 14 | **institutions** | n. | 机构 | 因斯提优申斯 |
+| 15 | **shapes** | v. | 塑造 | 谢普斯 |
+| 16 | **environment** | n. | 环境 | 因外润门特 |
+| 17 | **compatible** | adj. | 兼容的，适合的 | 康拍特波尔 |
+| 18 | **careers** | n. | 职业，事业 | 开尔斯 |
+| 19 | **recommendations** | n. | 推荐 | 瑞肯得申斯 |
+| 20 | **successful** | adj. | 成功的 | 萨克塞斯夫 |
+| 21 | **personality type** | n.phr. | 性格类型 | 波瑟那力 太普 |
+| 22 | **social occupation** | n.phr. | 社交型职业 | 搜申 奥克优配申 |
+| 23 | **results** | n. | 结果 | 瑞兹乐茨 |
+| 24 | **compatible careers** | n.phr. | 适合的职业 | 康拍特波尔 开尔斯 |
+
+---
+
+## 🔍 重点词汇详解
+
+### 1. occupation vs. career vs. job — 职业三兄弟
+
+> 三个词都能翻译成「工作/职业」，但语境和正式程度不同。
+
+| 单词 | 正式程度 | 含义侧重 | 例句 |
+|------|---------|---------|------|
+| **job** | ⭐ 日常 | 具体工作 | I got a new job. |
+| **occupation** | ⭐⭐ 正式 | 职业类别（填表用） | What is your occupation? |
+| **career** | ⭐⭐⭐ 宏观 | 一生的职业道路 | She had a successful career. |
+
+💡 **教练提示**：填表首选 occupation，日常聊天用 job，谈人生规划用 career。
+
+---
+
+### 2. 职业名称速查
+
+> 本课集中出现了一批职业名称，按行业分类记忆更高效。
+
+| 行业 | 职业 | 工作内容 |
+|------|------|---------|
+| 金融 | **accountant** | 管理财务记录 |
+| 金融 | **bank clerk** | 在银行服务客户 |
+| 制造 | **factory worker** | 在工厂组装产品 |
+| 创意 | **designer** | 从事设计工作 |
+| 商务 | **salesperson** | 销售产品 |
+
+**例句**：
+- *An **accountant** works with numbers in **financial institutions**.*
+  （会计师在金融机构里处理数字。）
+- *A **factory worker** **assembles** products on the production line.*
+  （工厂工人在生产线上组装产品。）
+
+---
+
+### 3. compatible /kəmˈpætəbl/ — 兼容的，适合的
+
+> 指两个事物能够和谐共存或配合。用于描述性格与职业的匹配度。
+
+**例句**：
+- *This **personality type** is **compatible** with social occupations.*
+  （这种性格类型适合社交型职业。）
+- *Find a career that is **compatible** with your strengths.*
+  （找到一个与你优势兼容的职业。）
+
+💡 **教练提示**：compatible 的名词形式是 compatibility。IT 领域也常用这个词（系统兼容性）。
+
+---
+
+### 4. conventional /kənˈvenʃənl/ — 传统的
+
+> 符合常规做法或传统观念的。
+
+**例句**：
+- *She prefers a **conventional** office job over freelancing.*
+  （她更喜欢传统的办公室工作，而不是自由职业。）
+- ***Conventional** careers like banking are still popular.*
+  （银行等传统职业仍然很受欢迎。）
+
+💡 **教练提示**：conventional ↔ unconventional（非传统的）。convention = 惯例/大会。
+
+---
+
+### 5. 职业动词：educates / assembles / organizes / shapes
+
+> 一组描述不同职业核心动作的动词。
+
+| 动词 | 含义 | 对应职业 |
+|------|------|---------|
+| **educates** | 教育 | 教师、培训师 |
+| **assembles** | 组装 | 工厂工人 |
+| **organizes** | 组织 | 经理、秘书 |
+| **shapes** | 塑造 | 设计师 |
+
+**例句**：
+- *A teacher **educates** students.*
+  （教师教育学生。）
+- *A designer **shapes** the environment we live in.*
+  （设计师塑造我们生活的环境。）
+
+---
+
+## 🧠 词汇分类记忆
+
+### 按词性分组
+
+| 职业名称 (n.) | 性格描述 (adj./n.) | 工作动作 (v.) |
+|-------------|-------------------|-------------|
+| accountant | personality type | educates |
+| bank clerk | conventional | assembles |
+| factory worker | compatible | organizes |
+| designer | successful | shapes |
+| salesperson | social | recommends |
+
+### 性格-职业匹配思维
+
+```
+性格类型 → 适合的职业方向
+├── 社交型 (Social) → salesperson, teacher
+├── 传统型 (Conventional) → accountant, bank clerk
+├── 实干型 (Realistic) → factory worker
+└── 艺术型 (Artistic) → designer
+```
+
+---
+
+## ✏️ 自测练习
+
+用下面的词填空：
+
+> occupation / accountant / designer / compatible / conventional / assembles / career
+
+1. What is your ______? — I'm a teacher. → **occupation**
+2. An ______ manages financial records. → **accountant**
+3. A ______ creates visual products and environments. → **designer**
+4. Find a job that is ______ with your personality. → **compatible**
+5. She chose a ______ career in banking. → **conventional**
+6. The factory worker ______ car parts every day. → **assembles**
+7. He had a long and successful ______ in marketing. → **career**
+
+---
+
+[⬅️ Unit 11](unit-11-pay.md) | [返回目录](../SUMMARY.md) | [Unit 13 ➡️](unit-13-employment.md)
