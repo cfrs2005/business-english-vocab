@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Business English Book 1 词汇精学手册 — 15 Units, 370+ 核心商务英语词汇">
+  <title>Business English 词汇精学</title>
+
+  <!-- ==========================================
+       Docsify — 零构建 Markdown 文档渲染引擎
+       主题: vue 暗色调, 搜索 + 侧边栏 + 翻页
+       ========================================== -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify-themeable@0/dist/css/theme-simple-dark.min.css">
+
+  <style>
+    /* ── 全局字体 ── */
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+    :root {
+      --base-font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --base-font-size: 16px;
+      --base-line-height: 1.75;
+
+      /* 品牌色: 深蓝渐变 */
+      --theme-color: #4f8cff;
+      --sidebar-background: #1a1e2e;
+      --sidebar-nav-link-color--active: #4f8cff;
+      --sidebar-name-color: #e8ecf1;
+
+      /* 内容区 */
+      --content-max-width: 860px;
+
+      /* 表格 */
+      --table-head-background: #252a3a;
+      --table-row-even-background: #1e2232;
+    }
+
+    /* ── 侧边栏品牌区 ── */
+    .sidebar .app-name {
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      padding: 1.2rem 1.5rem 0.5rem;
+    }
+
+    /* ── 表格优化 ── */
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      font-size: 0.92rem;
+    }
+    table th {
+      font-weight: 600;
+      text-transform: none;
+      white-space: nowrap;
+    }
+    table td, table th {
+      padding: 0.55rem 0.75rem;
+      border: 1px solid #2d3348;
+    }
+
+    /* ── 高亮提示块 ── */
+    .markdown-section blockquote {
+      border-left: 4px solid #4f8cff;
+      background: rgba(79, 140, 255, 0.06);
+      padding: 0.8rem 1rem;
+      margin: 1rem 0;
+      border-radius: 4px;
+    }
+
+    /* ── 教练提示 💡 ── */
+    .markdown-section p:has(> strong:first-child) {
+      margin-top: 0.3rem;
+    }
+
+    /* ── 自测练习区 ── */
+    .markdown-section h2:has(+ p) {
+      margin-top: 2rem;
+    }
+
+    /* ── 翻页导航 ── */
+    .docsify-pagination-container {
+      border-top: 1px solid #2d3348;
+      margin-top: 3rem;
+    }
+
+    /* ── 搜索框 ── */
+    .search input {
+      background: #252a3a !important;
+      border: 1px solid #3a4060 !important;
+      color: #e8ecf1 !important;
+      border-radius: 6px;
+    }
+    .search .matching-post {
+      border-bottom-color: #2d3348;
+    }
+
+    /* ── 代码块(流程图) ── */
+    .markdown-section pre {
+      background: #1a1e2e;
+      border: 1px solid #2d3348;
+      border-radius: 8px;
+      padding: 1rem 1.2rem;
+    }
+
+    /* ── 移动端优化 ── */
+    @media (max-width: 768px) {
+      :root {
+        --base-font-size: 15px;
+      }
+      table { font-size: 0.85rem; }
+      table td, table th { padding: 0.4rem 0.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <div id="app">加载中...</div>
+
+  <script>
+    window.$docsify = {
+      name: '📚 Business English 词汇精学',
+      repo: 'https://github.com/cfrs2005/business-english-vocab',
+      loadSidebar: '_sidebar.md',
+      subMaxLevel: 2,
+      auto2top: true,
+      search: {
+        placeholder: '🔍 搜索词汇...',
+        noData: '没有找到相关内容',
+        paths: 'auto',
+        depth: 3,
+      },
+      pagination: {
+        previousText: '⬅️ 上一课',
+        nextText: '下一课 ➡️',
+        crossChapter: true,
+        crossChapterText: true,
+      },
+      copyCode: {
+        buttonText: '复制',
+        successText: '已复制',
+      },
+      count: {
+        language: 'chinese',
+        isExpected: false,
+      },
+    };
+  </script>
+
+  <!-- Docsify 核心 + 插件 -->
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/docsify.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/plugins/search.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify-pagination/dist/docsify-pagination.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify-copy-code/dist/docsify-copy-code.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify-count/dist/countable.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/plugins/emoji.min.js"></script>
+</body>
+</html>
