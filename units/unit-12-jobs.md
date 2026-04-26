@@ -6,32 +6,32 @@
 
 ## 📋 核心词汇表
 
-| # | 单词 / 词组 | 词性 | 含义 | 中文谐音 |
-|---|-----------|------|------|----------|
-| 1 | **compatibility** | n. | 兼容性，适合度 | 康拍特必力提 |
-| 2 | **occupation** | n. | 职业 | 奥克优配申 |
-| 3 | **personalities** | n. | 性格，个性 | 波瑟那力提斯 |
-| 4 | **accountant** | n. | 会计师 | 阿康腾特 |
-| 5 | **bank clerk** | n.phr. | 银行职员 | 班克 克乐克 |
-| 6 | **factory worker** | n.phr. | 工厂工人 | 发克特瑞 窝克 |
-| 7 | **designer** | n. | 设计师 | 迪赞格 |
-| 8 | **salesperson** | n. | 销售人员 | 塞尔斯波森 |
-| 9 | **conventional** | adj. | 传统的，保守的 | 肯外申恩 |
-| 10 | **educates** | v. | 教育 | 艾菊艾茨 |
-| 11 | **assembles** | v. | 组装 | 阿森波兹 |
-| 12 | **organizes** | v. | 组织 | 奥根艾兹 |
-| 13 | **financial** | adj. | 金融的 | 发奈申 |
-| 14 | **institutions** | n. | 机构 | 因斯提优申斯 |
-| 15 | **shapes** | v. | 塑造 | 谢普斯 |
-| 16 | **environment** | n. | 环境 | 因外润门特 |
-| 17 | **compatible** | adj. | 兼容的，适合的 | 康拍特波尔 |
-| 18 | **careers** | n. | 职业，事业 | 开尔斯 |
-| 19 | **recommendations** | n. | 推荐 | 瑞肯得申斯 |
-| 20 | **successful** | adj. | 成功的 | 萨克塞斯夫 |
-| 21 | **personality type** | n.phr. | 性格类型 | 波瑟那力 太普 |
-| 22 | **social occupation** | n.phr. | 社交型职业 | 搜申 奥克优配申 |
-| 23 | **results** | n. | 结果 | 瑞兹乐茨 |
-| 24 | **compatible careers** | n.phr. | 适合的职业 | 康拍特波尔 开尔斯 |
+| # | 单词 / 词组 | 音标 | 词性 | 含义 | 中文谐音 |
+|---|-----------|------|------|------|----------|
+| 1 | **compatibility** | /kəmˌpætəˈbɪlɪti/ | n. | 兼容性，适合度 | 康拍特必力提 |
+| 2 | **occupation** | /ˌɑːkjəˈpeɪʃən/ | n. | 职业 | 奥克优配申 |
+| 3 | **personalities** | /ˌpɜːrsəˈnælətiz/ | n. | 性格，个性 | 波瑟那力提斯 |
+| 4 | **accountant** | /əˈkaʊntənt/ | n. | 会计师 | 阿康腾特 |
+| 5 | **bank clerk** | /bæŋk klɜːrk/ | n.phr. | 银行职员 | 班克 克乐克 |
+| 6 | **factory worker** | /ˈfæktəri ˈwɜːrkər/ | n.phr. | 工厂工人 | 发克特瑞 窝克 |
+| 7 | **designer** | /dɪˈzaɪnər/ | n. | 设计师 | 迪赞格 |
+| 8 | **salesperson** | /ˈseɪlzpɜːrsən/ | n. | 销售人员 | 塞尔斯波森 |
+| 9 | **conventional** | /kənˈvɛnʃənəl/ | adj. | 传统的，保守的 | 肯外申恩 |
+| 10 | **educates** | /ˈɛdʒʊkeɪts/ | v. | 教育 | 艾菊艾茨 |
+| 11 | **assembles** | /əˈsɛmbəlz/ | v. | 组装 | 阿森波兹 |
+| 12 | **organizes** | /ˈɔːrɡənaɪzɪz/ | v. | 组织 | 奥根艾兹 |
+| 13 | **financial** | /faɪˈnænʃəl/ | adj. | 金融的 | 发奈申 |
+| 14 | **institutions** | /ˌɪnstɪˈtuːʃənz/ | n. | 机构 | 因斯提优申斯 |
+| 15 | **shapes** | /ʃeɪps/ | v. | 塑造 | 谢普斯 |
+| 16 | **environment** | /ɪnˈvaɪrənmənt/ | n. | 环境 | 因外润门特 |
+| 17 | **compatible** | /kəmˈpætəbəl/ | adj. | 兼容的，适合的 | 康拍特波尔 |
+| 18 | **careers** | /kəˈrɪrz/ | n. | 职业，事业 | 开尔斯 |
+| 19 | **recommendations** | /ˌrɛkəmɛnˈdeɪʃənz/ | n. | 推荐 | 瑞肯得申斯 |
+| 20 | **successful** | /səkˈsɛsfəl/ | adj. | 成功的 | 萨克塞斯夫 |
+| 21 | **personality type** | /ˌpɜːrsəˈnæləti taɪp/ | n.phr. | 性格类型 | 波瑟那力 太普 |
+| 22 | **social occupation** | /ˈsoʊʃəl ˌɑːkjəˈpeɪʃən/ | n.phr. | 社交型职业 | 搜申 奥克优配申 |
+| 23 | **results** | /rɪˈzʌlts/ | n. | 结果 | 瑞兹乐茨 |
+| 24 | **compatible careers** | /kəmˈpætəbəl kəˈrɪrz/ | n.phr. | 适合的职业 | 康拍特波尔 开尔斯 |
 
 ---
 

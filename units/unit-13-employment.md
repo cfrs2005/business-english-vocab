@@ -6,32 +6,32 @@
 
 ## 📋 核心词汇表
 
-| # | 单词 / 词组 | 词性 | 含义 | 中文谐音 |
-|---|-----------|------|------|----------|
-| 1 | **full-time** | adj. | 全职的 | 福泰姆 |
-| 2 | **part-time** | adj. | 兼职的 | 帕泰姆 |
-| 3 | **computer programmer** | n.phr. | 计算机程序员 | 肯皮尤特 普格拉默 |
-| 4 | **experience** | n. | 经验 | 伊克斯皮瑞恩斯 |
-| 5 | **pension plan** | n.phr. | 养老金计划 | 盘申 普兰 |
-| 6 | **overtime** | n. | 加班 | 欧瓦泰姆 |
-| 7 | **customer service operator** | n.phr. | 客服人员 | 卡斯特默 瑟维斯 奥佩瑞特 |
-| 8 | **permanent** | adj. | 永久的 | 珀曼恩特 |
-| 9 | **temporary** | adj. | 临时的 | 腾泼瑞瑞 |
-| 10 | **contract** | n. | 合同 | 康特拉克特 |
-| 11 | **terminate** | v. | 终止 | 特米那特 |
-| 12 | **retirement plan** | n.phr. | 退休计划 | 瑞泰瑞门特 普兰 |
-| 13 | **data-entry clerk** | n.phr. | 数据录入员 | 戴塔恩特瑞 克拉克 |
-| 14 | **vacancies** | n. | 空缺职位 | 维肯西兹 |
-| 15 | **opportunities** | n. | 机会 | 奥泼特优尼兹 |
-| 16 | **enroll** | v. | 注册 | 伊诺尔 |
-| 17 | **agreement** | n. | 协议 | 阿格瑞门特 |
-| 18 | **break room** | n.phr. | 休息室 | 布瑞克 鲁姆 |
-| 19 | **co-worker** | n. | 同事 | 考沃克尔 |
-| 20 | **manager** | n. | 经理 | 曼吉尔 |
-| 21 | **goal** | n. | 目标 | 沟尔 |
-| 22 | **fire** | v. | 解雇 | 法尔 |
-| 23 | **retirement fund** | n.phr. | 退休基金 | 瑞泰瑞门特 凡德 |
-| 24 | **permanent position** | n.phr. | 永久职位 | 珀曼恩特 坡齐申 |
+| # | 单词 / 词组 | 音标 | 词性 | 含义 | 中文谐音 |
+|---|-----------|------|------|------|----------|
+| 1 | **full-time** | /ˈfʊl taɪm/ | adj. | 全职的 | 福泰姆 |
+| 2 | **part-time** | /ˈpɑːrt taɪm/ | adj. | 兼职的 | 帕泰姆 |
+| 3 | **computer programmer** | /kəmˈpjuːtər ˈproʊɡræmər/ | n.phr. | 计算机程序员 | 肯皮尤特 普格拉默 |
+| 4 | **experience** | /ɪkˈspɪriəns/ | n. | 经验 | 伊克斯皮瑞恩斯 |
+| 5 | **pension plan** | /ˈpɛnʃən plæn/ | n.phr. | 养老金计划 | 盘申 普兰 |
+| 6 | **overtime** | /ˈoʊvərtaɪm/ | n. | 加班 | 欧瓦泰姆 |
+| 7 | **customer service operator** | /ˈkʌstəmər ˈsɜːrvɪs ˈɑːpəreɪtər/ | n.phr. | 客服人员 | 卡斯特默 瑟维斯 奥佩瑞特 |
+| 8 | **permanent** | /ˈpɜːrmənənt/ | adj. | 永久的 | 珀曼恩特 |
+| 9 | **temporary** | /ˈtɛmpərɛri/ | adj. | 临时的 | 腾泼瑞瑞 |
+| 10 | **contract** | /ˈkɑːntrækt/ | n. | 合同 | 康特拉克特 |
+| 11 | **terminate** | /ˈtɜːrmɪneɪt/ | v. | 终止 | 特米那特 |
+| 12 | **retirement plan** | /rɪˈtaɪərmənt plæn/ | n.phr. | 退休计划 | 瑞泰瑞门特 普兰 |
+| 13 | **data-entry clerk** | /ˈdeɪtə ˈɛntri klɜːrk/ | n.phr. | 数据录入员 | 戴塔恩特瑞 克拉克 |
+| 14 | **vacancies** | /ˈveɪkənsiz/ | n. | 空缺职位 | 维肯西兹 |
+| 15 | **opportunities** | /ˌɑːpərˈtuːnɪtiz/ | n. | 机会 | 奥泼特优尼兹 |
+| 16 | **enroll** | /ɪnˈroʊl/ | v. | 注册 | 伊诺尔 |
+| 17 | **agreement** | /əˈɡriːmənt/ | n. | 协议 | 阿格瑞门特 |
+| 18 | **break room** | /breɪk ruːm/ | n.phr. | 休息室 | 布瑞克 鲁姆 |
+| 19 | **co-worker** | /ˈkoʊ ˈwɜːrkər/ | n. | 同事 | 考沃克尔 |
+| 20 | **manager** | /ˈmænɪdʒər/ | n. | 经理 | 曼吉尔 |
+| 21 | **goal** | /ɡoʊl/ | n. | 目标 | 沟尔 |
+| 22 | **fire** | /faɪər/ | v. | 解雇 | 法尔 |
+| 23 | **retirement fund** | /rɪˈtaɪərmənt fʌnd/ | n.phr. | 退休基金 | 瑞泰瑞门特 凡德 |
+| 24 | **permanent position** | /ˈpɜːrmənənt pəˈzɪʃən/ | n.phr. | 永久职位 | 珀曼恩特 坡齐申 |
 
 ---
 

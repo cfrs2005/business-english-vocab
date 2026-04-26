@@ -6,32 +6,32 @@
 
 ## 📋 核心词汇表
 
-| # | 单词 / 词组 | 词性 | 含义 | 中文谐音 |
-|---|-----------|------|------|----------|
-| 1 | **introduction** | n. | 介绍，引见 | 因特若达克申 |
-| 2 | **etiquette** | n. | 礼仪 | 艾踢开特 |
-| 3 | **colleague** | n. | 同事 | 科利哥 |
-| 4 | **relationship** | n. | 关系 | 瑞雷申十普 |
-| 5 | **occupation** | n. | 职业 | 奥克优配申 |
-| 6 | **mention** | v. | 提及，说起 | 们申 |
-| 7 | **steer the conversation** | v.phr. | 引导对话 | 斯蒂尔 肯沃赛申 |
-| 8 | **left out** | adj.phr. | 被排除在外的 | 赖夫特 奥特 |
-| 9 | **common interest** | n.phr. | 共同兴趣 | 康们 因特瑞斯特 |
-| 10 | **included** | adj. | 被包括在内的 | 因克露迪的 |
-| 11 | **introduce you to** | v.phr. | 把你介绍给 | 因特若丢斯 尤 图 |
-| 12 | **pleasure** | n. | 荣幸，愉快 | 普赖惹 |
-| 13 | **soccer league** | n.phr. | 足球联赛 | 扫克 利哥 |
-| 14 | **act out** | v.phr. | 表演，扮演 | 艾克特 奥特 |
-| 15 | **something in common** | n.phr. | 共同点 | 桑姆星 因 康们 |
-| 16 | **greet** | v. | 问候 | 格瑞特 |
-| 17 | **journal entry** | n.phr. | 日记条目 | 者耐 恩吹 |
-| 18 | **hopefully** | adv. | 希望地 | 厚普夫里 |
-| 19 | **extract** | n. | 摘录，节选 | 艾克斯拽克特 |
-| 20 | **response** | n. | 回应，回答 | 瑞斯庞斯 |
-| 21 | **conversation** | n. | 对话，交谈 | 肯沃赛申 |
-| 22 | **switch roles** | v.phr. | 交换角色 | 斯维奇 肉兹 |
-| 23 | **similar interests** | n.phr. | 相似兴趣 | 西米乐 因特瑞斯茨 |
-| 24 | **make up** | v.phr. | 编造，虚构 | 梅克 阿普 |
+| # | 单词 / 词组 | 音标 | 词性 | 含义 | 中文谐音 |
+|---|-----------|------|------|------|----------|
+| 1 | **introduction** | /ˌɪntrəˈdʌkʃən/ | n. | 介绍，引见 | 因特若达克申 |
+| 2 | **etiquette** | /ˈɛtɪkɪt/ | n. | 礼仪 | 艾踢开特 |
+| 3 | **colleague** | /ˈkɑːliːɡ/ | n. | 同事 | 科利哥 |
+| 4 | **relationship** | /rɪˈleɪʃənʃɪp/ | n. | 关系 | 瑞雷申十普 |
+| 5 | **occupation** | /ˌɑːkjəˈpeɪʃən/ | n. | 职业 | 奥克优配申 |
+| 6 | **mention** | /ˈmɛnʃən/ | v. | 提及，说起 | 们申 |
+| 7 | **steer the conversation** | /stɪr ðə ˌkɑːnvərˈseɪʃən/ | v.phr. | 引导对话 | 斯蒂尔 肯沃赛申 |
+| 8 | **left out** | /lɛft aʊt/ | adj.phr. | 被排除在外的 | 赖夫特 奥特 |
+| 9 | **common interest** | /ˈkɑːmən ˈɪntrəst/ | n.phr. | 共同兴趣 | 康们 因特瑞斯特 |
+| 10 | **included** | /ɪnˈkluːdɪd/ | adj. | 被包括在内的 | 因克露迪的 |
+| 11 | **introduce you to** | /ˌɪntrəˈduːs juː tuː/ | v.phr. | 把你介绍给 | 因特若丢斯 尤 图 |
+| 12 | **pleasure** | /ˈplɛʒər/ | n. | 荣幸，愉快 | 普赖惹 |
+| 13 | **soccer league** | /ˈsɑːkər liːɡ/ | n.phr. | 足球联赛 | 扫克 利哥 |
+| 14 | **act out** | /ækt aʊt/ | v.phr. | 表演，扮演 | 艾克特 奥特 |
+| 15 | **something in common** | /ˈsʌmθɪŋ ɪn ˈkɑːmən/ | n.phr. | 共同点 | 桑姆星 因 康们 |
+| 16 | **greet** | /ɡriːt/ | v. | 问候 | 格瑞特 |
+| 17 | **journal entry** | /ˈdʒɜːrnəl ˈɛntri/ | n.phr. | 日记条目 | 者耐 恩吹 |
+| 18 | **hopefully** | /ˈhoʊpfəli/ | adv. | 希望地 | 厚普夫里 |
+| 19 | **extract** | /ˈɛkstrækt/ | n. | 摘录，节选 | 艾克斯拽克特 |
+| 20 | **response** | /rɪˈspɑːns/ | n. | 回应，回答 | 瑞斯庞斯 |
+| 21 | **conversation** | /ˌkɑːnvərˈseɪʃən/ | n. | 对话，交谈 | 肯沃赛申 |
+| 22 | **switch roles** | /swɪtʃ roʊlz/ | v.phr. | 交换角色 | 斯维奇 肉兹 |
+| 23 | **similar interests** | /ˈsɪmələr ˈɪntrəsts/ | n.phr. | 相似兴趣 | 西米乐 因特瑞斯茨 |
+| 24 | **make up** | /meɪk ʌp/ | v.phr. | 编造，虚构 | 梅克 阿普 |
 
 ---
 

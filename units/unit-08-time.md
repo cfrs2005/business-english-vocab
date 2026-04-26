@@ -6,31 +6,31 @@
 
 ## 📋 核心词汇表
 
-| # | 单词 / 词组 | 词性 | 含义 | 中文谐音 |
-|---|-----------|------|------|----------|
-| 1 | **confirm** | v. | 确认 | 肯副门 |
-| 2 | **presentation** | n. | 演示，报告 | 普瑞森太申 |
-| 3 | **boardroom** | n. | 会议室 | 波德入木 |
-| 4 | **set up** | v.phr. | 准备，布置 | 赛特阿普 |
-| 5 | **practice** | v. | 练习 | 普瑞克提斯 |
-| 6 | **coffee break** | n.phr. | 茶歇 | 考非 布瑞克 |
-| 7 | **sharp** | adv. | 准时，整点 | 夏普 |
-| 8 | **schedule** | v./n. | 安排；日程 | 斯开朱 |
-| 9 | **book** | v. | 预订 | 布克 |
-| 10 | **relax** | v. | 放松 | 瑞莱克斯 |
-| 11 | **impression** | n. | 印象 | 因普瑞申 |
-| 12 | **colleague** | n. | 同事 | 考利哥 |
-| 13 | **provide** | v. | 提供 | 普若外德 |
-| 14 | **reservation** | n. | 预订 | 瑞泽外申 |
-| 15 | **arrangement** | n. | 安排 | 阿瑞恩之门特 |
-| 16 | **waste time** | v.phr. | 浪费时间 | 外斯特 太木 |
-| 17 | **spend time** | v.phr. | 花时间 | 斯盆德 太木 |
-| 18 | **quarter to** | phr. | 差一刻 | 阔特 兔 |
-| 19 | **quarter past** | phr. | 过一刻 | 阔特 帕斯特 |
-| 20 | **half past** | phr. | 过半 | 哈夫 帕斯特 |
-| 21 | **cancelled** | v. | 被取消的 | 肯瑟尔德 |
-| 22 | **reschedule** | v. | 重新安排 | 瑞斯开朱 |
-| 23 | **activities** | n. | 活动 | 爱克提维提斯 |
+| # | 单词 / 词组 | 音标 | 词性 | 含义 | 中文谐音 |
+|---|-----------|------|------|------|----------|
+| 1 | **confirm** | /kənˈfɜːrm/ | v. | 确认 | 肯副门 |
+| 2 | **presentation** | /ˌprɛzənˈteɪʃən/ | n. | 演示，报告 | 普瑞森太申 |
+| 3 | **boardroom** | /ˈbɔːrdruːm/ | n. | 会议室 | 波德入木 |
+| 4 | **set up** | /sɛt ʌp/ | v.phr. | 准备，布置 | 赛特阿普 |
+| 5 | **practice** | /ˈpræktɪs/ | v. | 练习 | 普瑞克提斯 |
+| 6 | **coffee break** | /ˈkɔːfi breɪk/ | n.phr. | 茶歇 | 考非 布瑞克 |
+| 7 | **sharp** | /ʃɑːrp/ | adv. | 准时，整点 | 夏普 |
+| 8 | **schedule** | /ˈskɛdʒuːl/ | v./n. | 安排；日程 | 斯开朱 |
+| 9 | **book** | /bʊk/ | v. | 预订 | 布克 |
+| 10 | **relax** | /rɪˈlæks/ | v. | 放松 | 瑞莱克斯 |
+| 11 | **impression** | /ɪmˈprɛʃən/ | n. | 印象 | 因普瑞申 |
+| 12 | **colleague** | /ˈkɑːliːɡ/ | n. | 同事 | 考利哥 |
+| 13 | **provide** | /prəˈvaɪd/ | v. | 提供 | 普若外德 |
+| 14 | **reservation** | /ˌrɛzərˈveɪʃən/ | n. | 预订 | 瑞泽外申 |
+| 15 | **arrangement** | /əˈreɪndʒmənt/ | n. | 安排 | 阿瑞恩之门特 |
+| 16 | **waste time** | /weɪst taɪm/ | v.phr. | 浪费时间 | 外斯特 太木 |
+| 17 | **spend time** | /spɛnd taɪm/ | v.phr. | 花时间 | 斯盆德 太木 |
+| 18 | **quarter to** | /ˈkwɔːrtər tuː/ | phr. | 差一刻 | 阔特 兔 |
+| 19 | **quarter past** | /ˈkwɔːrtər pæst/ | phr. | 过一刻 | 阔特 帕斯特 |
+| 20 | **half past** | /hæf pæst/ | phr. | 过半 | 哈夫 帕斯特 |
+| 21 | **cancelled** | /ˈkænsəld/ | v. | 被取消的 | 肯瑟尔德 |
+| 22 | **reschedule** | /riːˈskɛdʒuːl/ | v. | 重新安排 | 瑞斯开朱 |
+| 23 | **activities** | /ækˈtɪvɪtiz/ | n. | 活动 | 爱克提维提斯 |
 
 ---
 

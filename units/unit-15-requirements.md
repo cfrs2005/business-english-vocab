@@ -6,33 +6,33 @@
 
 ## 📋 核心词汇表
 
-| # | 单词 / 词组 | 词性 | 含义 | 中文谐音 |
-|---|-----------|------|------|----------|
-| 1 | **skilled** | adj. | 有技能的 | 斯尅尔德 |
-| 2 | **unskilled** | adj. | 无技能的 | 安斯尅尔德 |
-| 3 | **qualifications** | n. | 资格，资质 | 快里菲开申斯 |
-| 4 | **research** | n./v. | 研究 | 瑞搜奇 |
-| 5 | **laboratory** | n. | 实验室 | 拉波拉托瑞 |
-| 6 | **maintenance** | n. | 维护，保养 | 门特嫩斯 |
-| 7 | **data entry** | n.phr. | 数据录入 | 戴特 安吹 |
-| 8 | **desirable** | adj. | 理想的，可取的 | 戴泽拉波 |
-| 9 | **shifts** | n. | 轮班 | 希夫茨 |
-| 10 | **interview** | n./v. | 面试 | 因特维尤 |
-| 11 | **applicant** | n. | 申请人 | 阿普赖肯特 |
-| 12 | **vacancies** | n. | 空缺职位 | 维肯斯斯 |
-| 13 | **degree** | n. | 学位 | 迪格里 |
-| 14 | **training** | n. | 培训 | 吹宁 |
-| 15 | **experience** | n. | 经验 | 伊克斯皮瑞恩斯 |
-| 16 | **requirements** | n. | 要求，条件 | 瑞快尔门茨 |
-| 17 | **performing** | v. | 执行，表现 | 波佛明 |
-| 18 | **resume** | n. | 简历 | 瑞组美 |
-| 19 | **career** | n. | 职业 | 克瑞尔 |
-| 20 | **manager** | n. | 经理 | 曼尼杰 |
-| 21 | **scientific** | adj. | 科学的 | 赛恩提飞克 |
-| 22 | **business** | n. | 商业 | 必兹尼斯 |
-| 23 | **necessary** | adj. | 必要的 | 耐色瑟瑞 |
-| 24 | **on the job** | phr. | 在职的，工作中 | 昂 的 乔布 |
-| 25 | **schedules** | n. | 日程安排 | 斯开朱尔斯 |
+| # | 单词 / 词组 | 音标 | 词性 | 含义 | 中文谐音 |
+|---|-----------|------|------|------|----------|
+| 1 | **skilled** | /skɪld/ | adj. | 有技能的 | 斯尅尔德 |
+| 2 | **unskilled** | /ʌnˈskɪld/ | adj. | 无技能的 | 安斯尅尔德 |
+| 3 | **qualifications** | /ˌkwɑːlɪfɪˈkeɪʃənz/ | n. | 资格，资质 | 快里菲开申斯 |
+| 4 | **research** | /rɪˈsɜːrtʃ/ | n./v. | 研究 | 瑞搜奇 |
+| 5 | **laboratory** | /ˈlæbrətɔːri/ | n. | 实验室 | 拉波拉托瑞 |
+| 6 | **maintenance** | /ˈmeɪntənəns/ | n. | 维护，保养 | 门特嫩斯 |
+| 7 | **data entry** | /ˈdeɪtə ˈɛntri/ | n.phr. | 数据录入 | 戴特 安吹 |
+| 8 | **desirable** | /dɪˈzaɪərəbəl/ | adj. | 理想的，可取的 | 戴泽拉波 |
+| 9 | **shifts** | /ʃɪfts/ | n. | 轮班 | 希夫茨 |
+| 10 | **interview** | /ˈɪntərvjuː/ | n./v. | 面试 | 因特维尤 |
+| 11 | **applicant** | /ˈæplɪkənt/ | n. | 申请人 | 阿普赖肯特 |
+| 12 | **vacancies** | /ˈveɪkənsiz/ | n. | 空缺职位 | 维肯斯斯 |
+| 13 | **degree** | /dɪˈɡriː/ | n. | 学位 | 迪格里 |
+| 14 | **training** | /ˈtreɪnɪŋ/ | n. | 培训 | 吹宁 |
+| 15 | **experience** | /ɪkˈspɪriəns/ | n. | 经验 | 伊克斯皮瑞恩斯 |
+| 16 | **requirements** | /rɪˈkwaɪərmənts/ | n. | 要求，条件 | 瑞快尔门茨 |
+| 17 | **performing** | /pərˈfɔːrmɪŋ/ | v. | 执行，表现 | 波佛明 |
+| 18 | **resume** | /ˈrɛzʊmeɪ/ | n. | 简历 | 瑞组美 |
+| 19 | **career** | /kəˈrɪr/ | n. | 职业 | 克瑞尔 |
+| 20 | **manager** | /ˈmænɪdʒər/ | n. | 经理 | 曼尼杰 |
+| 21 | **scientific** | /ˌsaɪənˈtɪfɪk/ | adj. | 科学的 | 赛恩提飞克 |
+| 22 | **business** | /ˈbɪznɪs/ | n. | 商业 | 必兹尼斯 |
+| 23 | **necessary** | /ˈnɛsəsɛri/ | adj. | 必要的 | 耐色瑟瑞 |
+| 24 | **on the job** | /ɑːn ðə dʒɑːb/ | phr. | 在职的，工作中 | 昂 的 乔布 |
+| 25 | **schedules** | /ˈskɛdʒuːlz/ | n. | 日程安排 | 斯开朱尔斯 |
 
 ---
 

@@ -6,32 +6,32 @@
 
 ## 📋 核心词汇表
 
-| # | 单词 / 词组 | 词性 | 含义 | 中文谐音 |
-|---|-----------|------|------|----------|
-| 1 | **time off** | n.phr. | 休假 | 泰姆 奥夫 |
-| 2 | **policies** | n. | 政策，制度 | 婆勒斯一斯 |
-| 3 | **vacation time** | n.phr. | 假期时间 | 外开申 泰姆 |
-| 4 | **public holidays** | n.phr. | 公共假期 | 帕布力克 好利第斯 |
-| 5 | **request** | v./n. | 申请，请求 | 瑞克斯特 |
-| 6 | **supervisor** | n. | 主管 | 苏泊外则 |
-| 7 | **disrupting** | v. | 干扰，打乱 | 迪斯入普听 |
-| 8 | **workflow** | n. | 工作流程 | 沃克弗楼 |
-| 9 | **weekends** | n. | 周末 | 威肯兹 |
-| 10 | **weekdays** | n. | 工作日 | 威克得斯 |
-| 11 | **sick time** | n.phr. | 病假 | 西克 泰姆 |
-| 12 | **payroll** | n. | 薪资部门 | 配若尔 |
-| 13 | **Human Resources** | n. | 人力资源（HR） | 优门 瑞搜斯 |
-| 14 | **Director** | n. | 总监 | 迪莱克特 |
-| 15 | **arrangements** | n. | 安排 | 瑞恩之门次 |
-| 16 | **advance** | n. | 提前 | 艾德弯斯 |
-| 17 | **approve** | v. | 批准 | 阿普入夫 |
-| 18 | **form** | n. | 表格 | 佛姆 |
-| 19 | **notify** | v. | 通知 | 诺体发 |
-| 20 | **employees** | n. | 员工 | 安普罗一斯 |
-| 21 | **confusion** | n. | 困惑 | 肯府真 |
-| 22 | **review** | v. | 回顾，审查 | 瑞外 |
-| 23 | **addition** | n. | 额外 | 阿迪申 |
-| 24 | **inquire** | v. | 询问 | 因快尔 |
+| # | 单词 / 词组 | 音标 | 词性 | 含义 | 中文谐音 |
+|---|-----------|------|------|------|----------|
+| 1 | **time off** | /taɪm ɔːf/ | n.phr. | 休假 | 泰姆 奥夫 |
+| 2 | **policies** | /ˈpɑːləsiz/ | n. | 政策，制度 | 婆勒斯一斯 |
+| 3 | **vacation time** | /veɪˈkeɪʃən taɪm/ | n.phr. | 假期时间 | 外开申 泰姆 |
+| 4 | **public holidays** | /ˈpʌblɪk ˈhɑːlɪdeɪz/ | n.phr. | 公共假期 | 帕布力克 好利第斯 |
+| 5 | **request** | /rɪˈkwɛst/ | v./n. | 申请，请求 | 瑞克斯特 |
+| 6 | **supervisor** | /ˈsuːpərvaɪzər/ | n. | 主管 | 苏泊外则 |
+| 7 | **disrupting** | /dɪsˈrʌptɪŋ/ | v. | 干扰，打乱 | 迪斯入普听 |
+| 8 | **workflow** | /ˈwɜːrkfloʊ/ | n. | 工作流程 | 沃克弗楼 |
+| 9 | **weekends** | /ˈwiːkɛndz/ | n. | 周末 | 威肯兹 |
+| 10 | **weekdays** | /ˈwiːkdeɪz/ | n. | 工作日 | 威克得斯 |
+| 11 | **sick time** | /sɪk taɪm/ | n.phr. | 病假 | 西克 泰姆 |
+| 12 | **payroll** | /ˈpeɪroʊl/ | n. | 薪资部门 | 配若尔 |
+| 13 | **Human Resources** | /ˈhjuːmən rɪˈsɔːrsɪz/ | n. | 人力资源（HR） | 优门 瑞搜斯 |
+| 14 | **Director** | /dəˈrɛktər/ | n. | 总监 | 迪莱克特 |
+| 15 | **arrangements** | /əˈreɪndʒmənts/ | n. | 安排 | 瑞恩之门次 |
+| 16 | **advance** | /ədˈvæns/ | n. | 提前 | 艾德弯斯 |
+| 17 | **approve** | /əˈpruːv/ | v. | 批准 | 阿普入夫 |
+| 18 | **form** | /fɔːrm/ | n. | 表格 | 佛姆 |
+| 19 | **notify** | /ˈnoʊtɪfaɪ/ | v. | 通知 | 诺体发 |
+| 20 | **employees** | /ɪmˈplɔɪiːz/ | n. | 员工 | 安普罗一斯 |
+| 21 | **confusion** | /kənˈfjuːʒən/ | n. | 困惑 | 肯府真 |
+| 22 | **review** | /rɪˈvjuː/ | v. | 回顾，审查 | 瑞外 |
+| 23 | **addition** | /əˈdɪʃən/ | n. | 额外 | 阿迪申 |
+| 24 | **inquire** | /ɪnˈkwaɪər/ | v. | 询问 | 因快尔 |
 
 ---
 

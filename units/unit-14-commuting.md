@@ -6,32 +6,32 @@
 
 ## 📋 核心词汇表
 
-| # | 单词 / 词组 | 词性 | 含义 | 中文谐音 |
-|---|-----------|------|------|----------|
-| 1 | **commute** | v./n. | 通勤 | 卡谬特 |
-| 2 | **stare out the window** | v.phr. | 凝视窗外 | 斯代尔 奥特 温楼 |
-| 3 | **make good use of** | v.phr. | 充分利用 | 梅克 古兹 奥夫 |
-| 4 | **subway** | n. | 地铁 | 萨布威 |
-| 5 | **plan out** | v.phr. | 详细计划 | 普莱恩 奥特 |
-| 6 | **catch up on** | v.phr. | 补做，赶上 | 切奇 阿庞 |
-| 7 | **passenger** | n. | 乘客 | 帕森者 |
-| 8 | **knitting** | n. | 编织 | 尼廷 |
-| 9 | **to-do list** | n.phr. | 待办事项 | 图度 里斯特 |
-| 10 | **carpool** | n./v. | 拼车 | 卡普 |
-| 11 | **traffic jam** | n.phr. | 交通堵塞 | 垂飞克 詹姆 |
-| 12 | **accomplish** | v. | 完成 | 阿康利什 |
-| 13 | **reliable** | adj. | 可靠的 | 瑞莱博 |
-| 14 | **crowded** | adj. | 拥挤的 | 克劳迪的 |
-| 15 | **co-worker** | n. | 同事 | 扣沃克 |
-| 16 | **sick** | adj. | 生病的 | 西克 |
-| 17 | **journal entry** | n.phr. | 日记条目 | 者耐 恩垂 |
-| 18 | **method of transport** | n.phr. | 交通方式 | 麦瑟德 特绕斯波特 |
-| 19 | **available seats** | n.phr. | 可用座位 | 维莱博尔 希茨 |
-| 20 | **benefit** | n. | 好处 | 本尼特 |
-| 21 | **expensive** | adj. | 昂贵的 | 伊克斯盆斯福 |
-| 22 | **avoid** | v. | 避免 | 阿沃德 |
-| 23 | **dialogue** | n. | 对话 | 戴洛格 |
-| 24 | **system** | n. | 系统 | 西斯特姆 |
+| # | 单词 / 词组 | 音标 | 词性 | 含义 | 中文谐音 |
+|---|-----------|------|------|------|----------|
+| 1 | **commute** | /kəˈmjuːt/ | v./n. | 通勤 | 卡谬特 |
+| 2 | **stare out the window** | /stɛr aʊt ðə ˈwɪndoʊ/ | v.phr. | 凝视窗外 | 斯代尔 奥特 温楼 |
+| 3 | **make good use of** | /meɪk ɡʊd juːs ʌv/ | v.phr. | 充分利用 | 梅克 古兹 奥夫 |
+| 4 | **subway** | /ˈsʌbweɪ/ | n. | 地铁 | 萨布威 |
+| 5 | **plan out** | /plæn aʊt/ | v.phr. | 详细计划 | 普莱恩 奥特 |
+| 6 | **catch up on** | /kætʃ ʌp ɑːn/ | v.phr. | 补做，赶上 | 切奇 阿庞 |
+| 7 | **passenger** | /ˈpæsɪndʒər/ | n. | 乘客 | 帕森者 |
+| 8 | **knitting** | /ˈnɪtɪŋ/ | n. | 编织 | 尼廷 |
+| 9 | **to-do list** | /tuː-duː lɪst/ | n.phr. | 待办事项 | 图度 里斯特 |
+| 10 | **carpool** | /ˈkɑːrpuːl/ | n./v. | 拼车 | 卡普 |
+| 11 | **traffic jam** | /ˈtræfɪk dʒæm/ | n.phr. | 交通堵塞 | 垂飞克 詹姆 |
+| 12 | **accomplish** | /əˈkɑːmplɪʃ/ | v. | 完成 | 阿康利什 |
+| 13 | **reliable** | /rɪˈlaɪəbəl/ | adj. | 可靠的 | 瑞莱博 |
+| 14 | **crowded** | /ˈkraʊdɪd/ | adj. | 拥挤的 | 克劳迪的 |
+| 15 | **co-worker** | /ˈkoʊ ˈwɜːrkər/ | n. | 同事 | 扣沃克 |
+| 16 | **sick** | /sɪk/ | adj. | 生病的 | 西克 |
+| 17 | **journal entry** | /ˈdʒɜːrnəl ˈɛntri/ | n.phr. | 日记条目 | 者耐 恩垂 |
+| 18 | **method of transport** | /ˈmɛθəd ʌv ˈtrænspɔːrt/ | n.phr. | 交通方式 | 麦瑟德 特绕斯波特 |
+| 19 | **available seats** | /əˈveɪləbəl siːts/ | n.phr. | 可用座位 | 维莱博尔 希茨 |
+| 20 | **benefit** | /ˈbɛnɪfɪt/ | n. | 好处 | 本尼特 |
+| 21 | **expensive** | /ɪkˈspɛnsɪv/ | adj. | 昂贵的 | 伊克斯盆斯福 |
+| 22 | **avoid** | /əˈvɔɪd/ | v. | 避免 | 阿沃德 |
+| 23 | **dialogue** | /ˈdaɪəlɔːɡ/ | n. | 对话 | 戴洛格 |
+| 24 | **system** | /ˈsɪstəm/ | n. | 系统 | 西斯特姆 |
 
 ---
 

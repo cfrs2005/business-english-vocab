@@ -6,32 +6,32 @@
 
 ## 📋 核心词汇表
 
-| # | 单词 / 词组 | 词性 | 含义 | 中文谐音 |
-|---|-----------|------|------|----------|
-| 1 | **effective scheduling** | n.phr. | 有效的日程安排 | 伊费克提夫 斯开久林 |
-| 2 | **electronic planner** | n.phr. | 电子计划器 | 伊莱克特罗尼克 普莱纳 |
-| 3 | **wall calendar** | n.phr. | 挂历 | 沃 卡伦德 |
-| 4 | **up-to-date** | adj. | 最新的 | 阿普兔迪特 |
-| 5 | **appointment** | n. | 预约 | 阿普因特门特 |
-| 6 | **priority** | n. | 优先事项 | 普拉艾瑞提 |
-| 7 | **deadline** | n. | 截止日期 | 戴德莱恩 |
-| 8 | **diary** | n. | 日程本，日记 | 戴瑞 |
-| 9 | **erase** | v. | 擦除，删除 | 伊瑞斯 |
-| 10 | **schedule** | n./v. | 日程表；安排 | 斯开久 |
-| 11 | **reschedule** | v. | 重新安排 | 瑞斯开久 |
-| 12 | **confirm** | v. | 确认 | 肯夫姆 |
-| 13 | **associate** | n. | 同事，合作伙伴 | 阿搜希艾特 |
-| 14 | **cancelling** | v. | 取消 | 肯斯林 |
-| 15 | **planner** | n. | 计划器 | 普莱纳 |
-| 16 | **business success** | n.phr. | 商业成功 | 必兹尼斯 萨克西斯 |
-| 17 | **organized** | adj. | 有条理的 | 奥根艾兹德 |
-| 18 | **technology** | n. | 技术 | 太克诺罗吉 |
-| 19 | **relaxation** | n. | 放松 | 瑞拉克斯申 |
-| 20 | **free time** | n.phr. | 空闲时间 | 福瑞 泰姆 |
-| 21 | **energy** | n. | 精力 | 艾纳吉 |
-| 22 | **monthly** | adj. | 每月的 | 芒斯利 |
-| 23 | **to-do list** | n.phr. | 待办事项清单 | 图度 里斯特 |
-| 24 | **weekly planner** | n.phr. | 周计划表 | 威克利 普莱纳 |
+| # | 单词 / 词组 | 音标 | 词性 | 含义 | 中文谐音 |
+|---|-----------|------|------|------|----------|
+| 1 | **effective scheduling** | /ɪˈfɛktɪv ˈskɛdʒuːlɪŋ/ | n.phr. | 有效的日程安排 | 伊费克提夫 斯开久林 |
+| 2 | **electronic planner** | /ɪˌlɛkˈtrɑːnɪk ˈplænər/ | n.phr. | 电子计划器 | 伊莱克特罗尼克 普莱纳 |
+| 3 | **wall calendar** | /wɔːl ˈkæləndər/ | n.phr. | 挂历 | 沃 卡伦德 |
+| 4 | **up-to-date** | /ˌʌptəˈdeɪt/ | adj. | 最新的 | 阿普兔迪特 |
+| 5 | **appointment** | /əˈpɔɪntmənt/ | n. | 预约 | 阿普因特门特 |
+| 6 | **priority** | /praɪˈɔːrɪti/ | n. | 优先事项 | 普拉艾瑞提 |
+| 7 | **deadline** | /ˈdɛdlaɪn/ | n. | 截止日期 | 戴德莱恩 |
+| 8 | **diary** | /ˈdaɪəri/ | n. | 日程本，日记 | 戴瑞 |
+| 9 | **erase** | /ɪˈreɪs/ | v. | 擦除，删除 | 伊瑞斯 |
+| 10 | **schedule** | /ˈskɛdʒuːl/ | n./v. | 日程表；安排 | 斯开久 |
+| 11 | **reschedule** | /riːˈskɛdʒuːl/ | v. | 重新安排 | 瑞斯开久 |
+| 12 | **confirm** | /kənˈfɜːrm/ | v. | 确认 | 肯夫姆 |
+| 13 | **associate** | /əˈsoʊʃiət/ | n. | 同事，合作伙伴 | 阿搜希艾特 |
+| 14 | **cancelling** | /ˈkænsəlɪŋ/ | v. | 取消 | 肯斯林 |
+| 15 | **planner** | /ˈplænər/ | n. | 计划器 | 普莱纳 |
+| 16 | **business success** | /ˈbɪznɪs səkˈsɛs/ | n.phr. | 商业成功 | 必兹尼斯 萨克西斯 |
+| 17 | **organized** | /ˈɔːrɡənaɪzd/ | adj. | 有条理的 | 奥根艾兹德 |
+| 18 | **technology** | /tɛkˈnɑːlədʒi/ | n. | 技术 | 太克诺罗吉 |
+| 19 | **relaxation** | /ˌriːlækˈseɪʃən/ | n. | 放松 | 瑞拉克斯申 |
+| 20 | **free time** | /friː taɪm/ | n.phr. | 空闲时间 | 福瑞 泰姆 |
+| 21 | **energy** | /ˈɛnərdʒi/ | n. | 精力 | 艾纳吉 |
+| 22 | **monthly** | /ˈmʌnθli/ | adj. | 每月的 | 芒斯利 |
+| 23 | **to-do list** | /tuː-duː lɪst/ | n.phr. | 待办事项清单 | 图度 里斯特 |
+| 24 | **weekly planner** | /ˈwiːkli ˈplænər/ | n.phr. | 周计划表 | 威克利 普莱纳 |
 
 ---
 

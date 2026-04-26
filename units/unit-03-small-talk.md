@@ -6,32 +6,32 @@
 
 ## 📋 核心词汇表
 
-| # | 单词 / 词组 | 词性 | 含义 | 中文谐音 |
-|---|-----------|------|------|----------|
-| 1 | **small talk** | n.phr. | 闲聊，寒暄 | 斯莫尔 托克 |
-| 2 | **conversation flow** | n.phr. | 对话流畅度 | 肯沃赛申 弗楼 |
-| 3 | **what they do for a living** | phr. | 他们的职业是什么 | — |
-| 4 | **job involves** | v.phr. | 工作涉及 | 搅伯 因沃尔夫 |
-| 5 | **former jobs** | n.phr. | 以前的工作 | 佛默 搅伯斯 |
-| 6 | **safe topics** | n.phr. | 安全话题 | 塞夫 托皮克斯 |
-| 7 | **hometown** | n. | 家乡 | 宏汤 |
-| 8 | **marital status** | n.phr. | 婚姻状况 | 麦瑞特尔 斯泰图斯 |
-| 9 | **religion** | n. | 宗教 | 瑞里真 |
-| 10 | **avoid asking** | v.phr. | 避免询问 | 阿沃德 阿斯英 |
-| 11 | **blog extract** | n.phr. | 博客节选 | 布洛格 伊克斯拽克特 |
-| 12 | **strangers** | n. | 陌生人 | 斯特瑞恩杰斯 |
-| 13 | **consultant** | n. | 顾问 | 肯萨尔腾特 |
-| 14 | **bring up** | v.phr. | 提出，提及 | 布林 阿普 |
-| 15 | **client** | n. | 客户 | 克莱恩特 |
-| 16 | **make small talk** | v.phr. | 进行闲聊 | 梅克 斯莫尔 托克 |
-| 17 | **discuss** | v. | 讨论 | 迪斯卡斯 |
-| 18 | **avoid talking about** | v.phr. | 避免谈论 | 阿沃德 托克英 额抱特 |
-| 19 | **everyday things** | n.phr. | 日常事物 | 艾瑞迪 席英斯 |
-| 20 | **belief** | n. | 信仰 | 比利夫 |
-| 21 | **worship** | v. | 崇拜 | 沃尔什普 |
-| 22 | **temperature** | n. | 温度 | 腾普拉车 |
-| 23 | **supplies** | n. | 物资，用品 | 萨普莱斯 |
-| 24 | **personal topics** | n.phr. | 个人话题 | 波森 托皮克斯 |
+| # | 单词 / 词组 | 音标 | 词性 | 含义 | 中文谐音 |
+|---|-----------|------|------|------|----------|
+| 1 | **small talk** | /smɔːl tɔːk/ | n.phr. | 闲聊，寒暄 | 斯莫尔 托克 |
+| 2 | **conversation flow** | /ˌkɑːnvərˈseɪʃən floʊ/ | n.phr. | 对话流畅度 | 肯沃赛申 弗楼 |
+| 3 | **what they do for a living** | /wɑːt ðeɪ duː fɔːr ə ˈlɪvɪŋ/ | phr. | 他们的职业是什么 | — |
+| 4 | **job involves** | /dʒɑːb ɪnˈvɑːlvz/ | v.phr. | 工作涉及 | 搅伯 因沃尔夫 |
+| 5 | **former jobs** | /ˈfɔːrmər dʒɑːbz/ | n.phr. | 以前的工作 | 佛默 搅伯斯 |
+| 6 | **safe topics** | /seɪf ˈtɑːpɪks/ | n.phr. | 安全话题 | 塞夫 托皮克斯 |
+| 7 | **hometown** | /ˈhoʊmtaʊn/ | n. | 家乡 | 宏汤 |
+| 8 | **marital status** | /ˈmærɪtəl ˈstætəs/ | n.phr. | 婚姻状况 | 麦瑞特尔 斯泰图斯 |
+| 9 | **religion** | /rɪˈlɪdʒən/ | n. | 宗教 | 瑞里真 |
+| 10 | **avoid asking** | /əˈvɔɪd ˈæskɪŋ/ | v.phr. | 避免询问 | 阿沃德 阿斯英 |
+| 11 | **blog extract** | /blɑːɡ ˈɛkstrækt/ | n.phr. | 博客节选 | 布洛格 伊克斯拽克特 |
+| 12 | **strangers** | /ˈstreɪndʒərz/ | n. | 陌生人 | 斯特瑞恩杰斯 |
+| 13 | **consultant** | /kənˈsʌltənt/ | n. | 顾问 | 肯萨尔腾特 |
+| 14 | **bring up** | /brɪŋ ʌp/ | v.phr. | 提出，提及 | 布林 阿普 |
+| 15 | **client** | /ˈklaɪənt/ | n. | 客户 | 克莱恩特 |
+| 16 | **make small talk** | /meɪk smɔːl tɔːk/ | v.phr. | 进行闲聊 | 梅克 斯莫尔 托克 |
+| 17 | **discuss** | /dɪˈskʌs/ | v. | 讨论 | 迪斯卡斯 |
+| 18 | **avoid talking about** | /əˈvɔɪd ˈtɔːkɪŋ əˈbaʊt/ | v.phr. | 避免谈论 | 阿沃德 托克英 额抱特 |
+| 19 | **everyday things** | /ˈɛvrideɪ θɪŋz/ | n.phr. | 日常事物 | 艾瑞迪 席英斯 |
+| 20 | **belief** | /bɪˈliːf/ | n. | 信仰 | 比利夫 |
+| 21 | **worship** | /ˈwɜːrʃɪp/ | v. | 崇拜 | 沃尔什普 |
+| 22 | **temperature** | /ˈtɛmpərətʃər/ | n. | 温度 | 腾普拉车 |
+| 23 | **supplies** | /səˈplaɪz/ | n. | 物资，用品 | 萨普莱斯 |
+| 24 | **personal topics** | /ˈpɜːrsənəl ˈtɑːpɪks/ | n.phr. | 个人话题 | 波森 托皮克斯 |
 
 ---
 

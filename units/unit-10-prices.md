@@ -6,31 +6,31 @@
 
 ## 📋 核心词汇表
 
-| # | 单词 / 词组 | 词性 | 含义 | 中文谐音 |
-|---|-----------|------|------|----------|
-| 1 | **price quote** | n.phr. | 报价 | 普莱斯 魄特 |
-| 2 | **high value** | adj.phr. | 高价值的 | 海 瓦流 |
-| 3 | **excellent prices** | n.phr. | 卓越的价格 | 埃克赛楞特 普莱斯 |
-| 4 | **competitors** | n. | 竞争对手 | 肯配特斯 |
-| 5 | **fair price** | n.phr. | 公道价格 | 费尔 普莱斯 |
-| 6 | **new line** | n.phr. | 新品系列 | 纽 莱恩 |
-| 7 | **oak furniture** | n.phr. | 橡木家具 | 奥克 分车彻 |
-| 8 | **reasonable** | adj. | 合理的 | 瑞森博 |
-| 9 | **tax** | n. | 税 | 太克斯 |
-| 10 | **fees** | n. | 费用 | 飞兹 |
-| 11 | **shipping costs** | n.phr. | 运输费用 | 希平 科茨 |
-| 12 | **sales tax** | n.phr. | 销售税 | 塞尔斯 太克斯 |
-| 13 | **VAT** | n. | 增值税 | 维艾替 |
-| 14 | **worth** | adj. | 值得的 | 沃斯 |
-| 15 | **exclude** | v. | 不包括 | 伊克斯克鲁德 |
-| 16 | **basic price** | n.phr. | 基础价格 | 贝斯克 普莱斯 |
-| 17 | **valuable** | adj. | 有价值的 | 维流博 |
-| 18 | **reasonably priced** | adj.phr. | 定价合理的 | 瑞森博里 普莱斯特 |
-| 19 | **delivery** | n. | 交付，送货 | 德里佛瑞 |
-| 20 | **profit** | n. | 利润 | 普若飞特 |
-| 21 | **salesperson** | n. | 销售人员 | 塞尔斯波森 |
-| 22 | **dining table** | n.phr. | 餐桌 | 戴宁 特博 |
-| 23 | **sales receipt** | n.phr. | 销售收据 | 塞尔斯 瑞西特 |
+| # | 单词 / 词组 | 音标 | 词性 | 含义 | 中文谐音 |
+|---|-----------|------|------|------|----------|
+| 1 | **price quote** | /praɪs kwoʊt/ | n.phr. | 报价 | 普莱斯 魄特 |
+| 2 | **high value** | /haɪ ˈvæljuː/ | adj.phr. | 高价值的 | 海 瓦流 |
+| 3 | **excellent prices** | /ˈɛksələnt ˈpraɪsɪz/ | n.phr. | 卓越的价格 | 埃克赛楞特 普莱斯 |
+| 4 | **competitors** | /kəmˈpɛtɪtərz/ | n. | 竞争对手 | 肯配特斯 |
+| 5 | **fair price** | /fɛr praɪs/ | n.phr. | 公道价格 | 费尔 普莱斯 |
+| 6 | **new line** | /nuː laɪn/ | n.phr. | 新品系列 | 纽 莱恩 |
+| 7 | **oak furniture** | /oʊk ˈfɜːrnɪtʃər/ | n.phr. | 橡木家具 | 奥克 分车彻 |
+| 8 | **reasonable** | /ˈriːzənəbəl/ | adj. | 合理的 | 瑞森博 |
+| 9 | **tax** | /tæks/ | n. | 税 | 太克斯 |
+| 10 | **fees** | /fiːz/ | n. | 费用 | 飞兹 |
+| 11 | **shipping costs** | /ˈʃɪpɪŋ kɔːsts/ | n.phr. | 运输费用 | 希平 科茨 |
+| 12 | **sales tax** | /seɪlz tæks/ | n.phr. | 销售税 | 塞尔斯 太克斯 |
+| 13 | **VAT** | /ˌviː eɪ ˈtiː/ | n. | 增值税 | 维艾替 |
+| 14 | **worth** | /wɜːrθ/ | adj. | 值得的 | 沃斯 |
+| 15 | **exclude** | /ɪkˈskluːd/ | v. | 不包括 | 伊克斯克鲁德 |
+| 16 | **basic price** | /ˈbeɪsɪk praɪs/ | n.phr. | 基础价格 | 贝斯克 普莱斯 |
+| 17 | **valuable** | /ˈvæljuəbəl/ | adj. | 有价值的 | 维流博 |
+| 18 | **reasonably priced** | /ˈriːzənəbli praɪst/ | adj.phr. | 定价合理的 | 瑞森博里 普莱斯特 |
+| 19 | **delivery** | /dɪˈlɪvəri/ | n. | 交付，送货 | 德里佛瑞 |
+| 20 | **profit** | /ˈprɑːfɪt/ | n. | 利润 | 普若飞特 |
+| 21 | **salesperson** | /ˈseɪlzpɜːrsən/ | n. | 销售人员 | 塞尔斯波森 |
+| 22 | **dining table** | /ˈdaɪnɪŋ ˈteɪbəl/ | n.phr. | 餐桌 | 戴宁 特博 |
+| 23 | **sales receipt** | /seɪlz rɪˈsiːt/ | n.phr. | 销售收据 | 塞尔斯 瑞西特 |
 
 ---
 

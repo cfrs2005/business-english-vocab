@@ -6,32 +6,32 @@
 
 ## 📋 核心词汇表
 
-| # | 单词 / 词组 | 词性 | 含义 | 中文谐音 |
-|---|-----------|------|------|----------|
-| 1 | **figures** | n. | 数字，数据 | 菲格斯 |
-| 2 | **consequences** | n. | 后果，影响 | 康色昆斯 |
-| 3 | **strategy** | n. | 策略，战略 | 斯特瑞特几 |
-| 4 | **forecast** | n./v. | 预测，预报 | 佛开斯特 |
-| 5 | **currency** | n. | 货币 | 克润西 |
-| 6 | **quarter** | n. | 季度；四分之一 | 阔特 |
-| 7 | **fraction** | n. | 小部分，分数 | 弗莱克申 |
-| 8 | **percent** | n. | 百分比 | 帕森特 |
-| 9 | **estimate** | v./n. | 估计，估算 | 艾斯提妹特 |
-| 10 | **exact** | adj. | 精确的 | 伊格扎克特 |
-| 11 | **approximately** | adv. | 大约 | 阿普罗克西麦特力 |
-| 12 | **sales figures** | n.phr. | 销售数据 | 塞尔斯 菲格斯 |
-| 13 | **market share** | n.phr. | 市场份额 | 马开特 舍尔 |
-| 14 | **official numbers** | n.phr. | 官方数字 | 哦飞申 纳姆伯斯 |
-| 15 | **sales forecast** | n.phr. | 销售预测 | 塞尔斯 佛开斯特 |
-| 16 | **sales report** | n.phr. | 销售报告 | 塞尔斯 瑞波特 |
-| 17 | **double sales** | v.phr. | 使销售翻倍 | 达步 塞尔斯 |
-| 18 | **increase by** | v.phr. | 增加（多少） | 因克瑞斯 拜 |
-| 19 | **previous year** | n.phr. | 前一年 | 普瑞维斯 耶 |
-| 20 | **earn more than** | v.phr. | 赚得超过 | 恩 摩尔 芬 |
-| 21 | **lose value** | v.phr. | 贬值 | 路兹 维由 |
-| 22 | **small fraction** | n.phr. | 小部分 | 斯莫 弗莱克申 |
-| 23 | **due date** | n.phr. | 截止日期 | 杜 迪特 |
-| 24 | **sales results** | n.phr. | 销售结果 | 塞尔斯 瑞泽兹 |
+| # | 单词 / 词组 | 音标 | 词性 | 含义 | 中文谐音 |
+|---|-----------|------|------|------|----------|
+| 1 | **figures** | /ˈfɪɡjərz/ | n. | 数字，数据 | 菲格斯 |
+| 2 | **consequences** | /ˈkɑːnsɪkwɛnsɪz/ | n. | 后果，影响 | 康色昆斯 |
+| 3 | **strategy** | /ˈstrætədʒi/ | n. | 策略，战略 | 斯特瑞特几 |
+| 4 | **forecast** | /ˈfɔːrkæst/ | n./v. | 预测，预报 | 佛开斯特 |
+| 5 | **currency** | /ˈkɜːrənsi/ | n. | 货币 | 克润西 |
+| 6 | **quarter** | /ˈkwɔːrtər/ | n. | 季度；四分之一 | 阔特 |
+| 7 | **fraction** | /ˈfrækʃən/ | n. | 小部分，分数 | 弗莱克申 |
+| 8 | **percent** | /pərˈsɛnt/ | n. | 百分比 | 帕森特 |
+| 9 | **estimate** | /ˈɛstɪmət/ | v./n. | 估计，估算 | 艾斯提妹特 |
+| 10 | **exact** | /ɪɡˈzækt/ | adj. | 精确的 | 伊格扎克特 |
+| 11 | **approximately** | /əˈprɑːksɪmətli/ | adv. | 大约 | 阿普罗克西麦特力 |
+| 12 | **sales figures** | /seɪlz ˈfɪɡjərz/ | n.phr. | 销售数据 | 塞尔斯 菲格斯 |
+| 13 | **market share** | /ˈmɑːrkɪt ʃɛr/ | n.phr. | 市场份额 | 马开特 舍尔 |
+| 14 | **official numbers** | /əˈfɪʃəl ˈnʌmbərz/ | n.phr. | 官方数字 | 哦飞申 纳姆伯斯 |
+| 15 | **sales forecast** | /seɪlz ˈfɔːrkæst/ | n.phr. | 销售预测 | 塞尔斯 佛开斯特 |
+| 16 | **sales report** | /seɪlz rɪˈpɔːrt/ | n.phr. | 销售报告 | 塞尔斯 瑞波特 |
+| 17 | **double sales** | /ˈdʌbəl seɪlz/ | v.phr. | 使销售翻倍 | 达步 塞尔斯 |
+| 18 | **increase by** | /ɪnˈkriːs baɪ/ | v.phr. | 增加（多少） | 因克瑞斯 拜 |
+| 19 | **previous year** | /ˈpriːviəs jɪr/ | n.phr. | 前一年 | 普瑞维斯 耶 |
+| 20 | **earn more than** | /ɜːrn mɔːr ðæn/ | v.phr. | 赚得超过 | 恩 摩尔 芬 |
+| 21 | **lose value** | /luːz ˈvæljuː/ | v.phr. | 贬值 | 路兹 维由 |
+| 22 | **small fraction** | /smɔːl ˈfrækʃən/ | n.phr. | 小部分 | 斯莫 弗莱克申 |
+| 23 | **due date** | /duː deɪt/ | n.phr. | 截止日期 | 杜 迪特 |
+| 24 | **sales results** | /seɪlz rɪˈzʌlts/ | n.phr. | 销售结果 | 塞尔斯 瑞泽兹 |
 
 ---
 

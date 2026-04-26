@@ -6,32 +6,32 @@
 
 ## 📋 核心词汇表
 
-| # | 单词 / 词组 | 词性 | 含义 | 中文谐音 |
-|---|-----------|------|------|----------|
-| 1 | **end a conversation** | v.phr. | 结束对话 | 恩德 肯沃赛申 |
-| 2 | **politely** | adv. | 礼貌地 | 坡赖特力 |
-| 3 | **excerpt** | n. | 摘录，节选 | 艾克瑟普特 |
-| 4 | **advice column** | n.phr. | 建议专栏 | 艾德外斯 考冷 |
-| 5 | **co-worker** | n. | 同事 | 考沃克 |
-| 6 | **hurt feelings** | n.phr. | 伤害感情 | 赫特 菲灵斯 |
-| 7 | **tone of voice** | n.phr. | 语气，声调 | 通 奥夫 沃伊斯 |
-| 8 | **unfortunately** | adv. | 不幸地 | 安佛车耐特力 |
-| 9 | **afraid** | adj. | 害怕的，恐怕 | 额弗雷德 |
-| 10 | **impolite** | adj. | 不礼貌的 | 额坡赖特 |
-| 11 | **return to work** | v.phr. | 返回工作 | 瑞特恩 图 沃克 |
-| 12 | **leave now** | v.phr. | 现在离开 | 力夫 闹 |
-| 13 | **foreign phrases** | n.phr. | 外语短语 | 佛润 费瑞斯 |
-| 14 | **busy** | adj. | 忙碌的 | 比贼 |
-| 15 | **colleague** | n. | 同事 | 考利哥 |
-| 16 | **fantastic** | adj. | 极好的 | 凡太斯提克 |
-| 17 | **Caribbean** | n./adj. | 加勒比（的） | 卡瑞比恩 |
-| 18 | **weather** | n. | 天气 | 外泽 |
-| 19 | **expenses** | n. | 费用，开销 | 艾克斯盆斯 |
-| 20 | **destination** | n. | 目的地 | 得斯提内申 |
-| 21 | **act out** | v.phr. | 表演 | 艾克特 奥特 |
-| 22 | **switch roles** | v.phr. | 交换角色 | 斯维奇 肉兹 |
-| 23 | **make up** | v.phr. | 编造 | 妹克 阿普 |
-| 24 | **bothering** | v. | 打扰 | 波泽瑞 |
+| # | 单词 / 词组 | 音标 | 词性 | 含义 | 中文谐音 |
+|---|-----------|------|------|------|----------|
+| 1 | **end a conversation** | /ɛnd ə ˌkɑːnvərˈseɪʃən/ | v.phr. | 结束对话 | 恩德 肯沃赛申 |
+| 2 | **politely** | /pəˈlaɪtli/ | adv. | 礼貌地 | 坡赖特力 |
+| 3 | **excerpt** | /ˈɛksɜːrpt/ | n. | 摘录，节选 | 艾克瑟普特 |
+| 4 | **advice column** | /ədˈvaɪs ˈkɑːləm/ | n.phr. | 建议专栏 | 艾德外斯 考冷 |
+| 5 | **co-worker** | /ˈkoʊ ˈwɜːrkər/ | n. | 同事 | 考沃克 |
+| 6 | **hurt feelings** | /hɜːrt ˈfiːlɪŋz/ | n.phr. | 伤害感情 | 赫特 菲灵斯 |
+| 7 | **tone of voice** | /toʊn ʌv vɔɪs/ | n.phr. | 语气，声调 | 通 奥夫 沃伊斯 |
+| 8 | **unfortunately** | /ʌnˈfɔːrtʃənətli/ | adv. | 不幸地 | 安佛车耐特力 |
+| 9 | **afraid** | /əˈfreɪd/ | adj. | 害怕的，恐怕 | 额弗雷德 |
+| 10 | **impolite** | /ˌɪmpəˈlaɪt/ | adj. | 不礼貌的 | 额坡赖特 |
+| 11 | **return to work** | /rɪˈtɜːrn tuː wɜːrk/ | v.phr. | 返回工作 | 瑞特恩 图 沃克 |
+| 12 | **leave now** | /liːv naʊ/ | v.phr. | 现在离开 | 力夫 闹 |
+| 13 | **foreign phrases** | /ˈfɔːrɪn ˈfreɪzɪz/ | n.phr. | 外语短语 | 佛润 费瑞斯 |
+| 14 | **busy** | /ˈbɪzi/ | adj. | 忙碌的 | 比贼 |
+| 15 | **colleague** | /ˈkɑːliːɡ/ | n. | 同事 | 考利哥 |
+| 16 | **fantastic** | /fænˈtæstɪk/ | adj. | 极好的 | 凡太斯提克 |
+| 17 | **Caribbean** | /ˌkærɪˈbiːən/ | n./adj. | 加勒比（的） | 卡瑞比恩 |
+| 18 | **weather** | /ˈwɛðər/ | n. | 天气 | 外泽 |
+| 19 | **expenses** | /ɪkˈspɛnsɪz/ | n. | 费用，开销 | 艾克斯盆斯 |
+| 20 | **destination** | /ˌdɛstɪˈneɪʃən/ | n. | 目的地 | 得斯提内申 |
+| 21 | **act out** | /ækt aʊt/ | v.phr. | 表演 | 艾克特 奥特 |
+| 22 | **switch roles** | /swɪtʃ roʊlz/ | v.phr. | 交换角色 | 斯维奇 肉兹 |
+| 23 | **make up** | /meɪk ʌp/ | v.phr. | 编造 | 妹克 阿普 |
+| 24 | **bothering** | /ˈbɑːðərɪŋ/ | v. | 打扰 | 波泽瑞 |
 
 ---
 
