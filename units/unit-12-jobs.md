@@ -156,6 +156,50 @@
 6. The factory worker ______ car parts every day. → **assembles**
 7. He had a long and successful ______ in marketing. → **career**
 
+
+## 🔗 Collocations (High Frequency)
+
+| Collocation | Meaning | Example |
+|---|---|---|
+| job compatibility | 岗位匹配度 | We assessed job compatibility in interviews. |
+| occupational profile | 职业画像 | The occupational profile includes key skills. |
+| personality fit | 性格匹配 | Personality fit matters in customer-facing roles. |
+| career path | 职业路径 | The career path has three promotion levels. |
+| role responsibilities | 岗位职责 | Role responsibilities are clearly documented. |
+| cross-functional work | 跨职能协作 | This role requires cross-functional work. |
+
+## 🎚 Register (Tone Ladder)
+
+| Direct | Neutral Business | More Polite |
+|---|---|---|
+| This job is not for me. | This role may not align with my strengths. | This role may be less aligned with my long-term focus. |
+| I want a better job. | I am exploring broader responsibilities. | I am interested in opportunities with broader impact. |
+| What is this job? | Could you outline the role scope? | Could you share more detail on responsibilities and growth path? |
+
+## 🩺 Error Clinic
+
+- Job title only thinking:
+  - Evaluate real responsibilities, not title attractiveness.
+- Career language:
+  - Prefer `growth path` over vague `better future` statements.
+- Fit mismatch:
+  - Mention strengths and evidence when discussing fit.
+
+## ✍️ Mini Task (Output)
+
+Write a 5-line self-introduction for a role application:
+
+1. current role,
+2. two strengths,
+3. one relevant achievement,
+4. why this role fits.
+
+## ✅ Checkpoint
+
+- I can describe job fit clearly.
+- I can connect personality and role demands.
+- I can present career direction with focus.
+
 ---
 
 [⬅️ Unit 11](unit-11-pay.md) | [返回目录](../SUMMARY.md) | [Unit 13 ➡️](unit-13-employment.md)

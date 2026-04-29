@@ -155,6 +155,51 @@
 5. Please speak to the ______ when you arrive. → **receptionist**
 6. The meeting room is ______ on the second floor. → **located**
 
+
+## 🔗 Collocations (High Frequency)
+
+| Collocation | Meaning | Example |
+|---|---|---|
+| give directions | 指路 | Could you give directions to the finance office? |
+| walk two blocks | 走两个街区 | Walk two blocks and turn right. |
+| take the exit | 从出口离开 | Take the west exit from the station. |
+| on the avenue | 在大道上 | The office is on Pine Avenue. |
+| next to the lobby | 在大堂旁边 | The meeting room is next to the lobby. |
+| across from | 在对面 | The bank is across from our building. |
+
+## 🎚 Register (Tone Ladder)
+
+| Direct | Neutral Business | More Polite |
+|---|---|---|
+| Go straight. | Please go straight for one block. | Could you please go straight for one block? |
+| Turn left there. | Then turn left at the corner. | Then kindly turn left at the next corner. |
+| It is over there. | It is located near the main entrance. | It is just beside the main entrance, on your right. |
+
+## 🩺 Error Clinic
+
+- `in` vs `on` street names:
+  - Use `on` for streets/avenues: *on King Street*.
+- Direction order:
+  - Give steps in sequence, not random landmarks.
+- Ambiguous references:
+  - Avoid `there` without a clear visual anchor.
+
+## ✍️ Mini Task (Output)
+
+Write directions for a visitor from station to your office in 6 lines:
+
+1. start point,
+2. number of blocks,
+3. one turn,
+4. one landmark,
+5. destination confirmation.
+
+## ✅ Checkpoint
+
+- I can give clear, step-by-step directions.
+- I can use landmarks to reduce confusion.
+- I can confirm destination politely.
+
 ---
 
 [⬅️ Unit 4](unit-04-business-etiquette.md) | [返回目录](../SUMMARY.md) | [Unit 6 ➡️](unit-06-numbers.md)

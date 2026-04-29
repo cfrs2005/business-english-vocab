@@ -176,6 +176,50 @@
 6. There are two ______ in the IT department. → **vacancies**
 7. He was ______ for coming late every day. → **fired**
 
+
+## 🔗 Collocations (High Frequency)
+
+| Collocation | Meaning | Example |
+|---|---|---|
+| full-time position | 全职岗位 | She accepted a full-time position. |
+| temporary contract | 临时合同 | The role starts as a temporary contract. |
+| pension plan | 养老金计划 | Full-time staff can join the pension plan. |
+| terminate a contract | 终止合同 | Either party may terminate a contract with notice. |
+| job vacancies | 职位空缺 | We posted job vacancies this week. |
+| retirement fund | 退休基金 | The company contributes to a retirement fund. |
+
+## 🎚 Register (Tone Ladder)
+
+| Direct | Neutral Business | More Polite |
+|---|---|---|
+| This is a temp job. | This is a temporary position. | This is currently structured as a temporary position. |
+| They fired him. | His employment was terminated. | His employment ended due to performance concerns. |
+| Sign this contract. | Please review and sign the contract. | Please review the contract and let us know any questions. |
+
+## 🩺 Error Clinic
+
+- `fire` vs `terminate` tone:
+  - Use `terminate` in formal documentation.
+- Contract assumption:
+  - Check notice period, benefits eligibility, and renewal conditions.
+- Employment type ambiguity:
+  - Confirm full-time vs part-time in writing.
+
+## ✍️ Mini Task (Output)
+
+Write a 5-line HR clarification email asking about:
+
+1. employment type,
+2. benefits eligibility,
+3. notice period,
+4. contract renewal.
+
+## ✅ Checkpoint
+
+- I can compare employment types clearly.
+- I can ask contract questions precisely.
+- I can use formal HR language correctly.
+
 ---
 
 [⬅️ Unit 12](unit-12-jobs.md) | [返回目录](../SUMMARY.md) | [Unit 14 ➡️](unit-14-commuting.md)

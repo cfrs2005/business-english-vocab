@@ -156,6 +156,50 @@
 6. Revenue will ______ 25% this year. → **increase by**
 7. The report is due at the end of the ______. → **quarter**
 
+
+## 🔗 Collocations (High Frequency)
+
+| Collocation | Meaning | Example |
+|---|---|---|
+| financial figures | 财务数据 | We reviewed the latest financial figures. |
+| sales forecast | 销售预测 | The sales forecast is conservative this quarter. |
+| currency risk | 汇率风险 | Currency risk affects import costs. |
+| quarterly results | 季度结果 | Quarterly results exceeded expectations. |
+| growth strategy | 增长策略 | Our growth strategy focuses on retention. |
+| cost consequences | 成本后果 | Delays have clear cost consequences. |
+
+## 🎚 Register (Tone Ladder)
+
+| Direct | Neutral Business | More Polite |
+|---|---|---|
+| The numbers are bad. | The figures are below target. | The current figures are below target, and we should adjust quickly. |
+| We will lose money. | This may impact margin. | This could put pressure on margin if trends continue. |
+| Your forecast is wrong. | The forecast assumptions may need revision. | Could we revisit the forecast assumptions together? |
+
+## 🩺 Error Clinic
+
+- Number reading:
+  - 1,500 is `one thousand five hundred`, not `one five zero zero` in reporting.
+- `percent` usage:
+  - Say `increased by 8 percent`, not `increased 8 percents`.
+- Data claim quality:
+  - Add time anchor: `this quarter`, `year over year`.
+
+## ✍️ Mini Task (Output)
+
+Write a 4-line mini report:
+
+1. one metric change,
+2. one reason,
+3. one risk,
+4. one action.
+
+## ✅ Checkpoint
+
+- I can describe trends with accurate number language.
+- I can connect data to action.
+- I can speak about risk without exaggeration.
+
 ---
 
 [⬅️ Unit 5](unit-05-directions.md) | [返回目录](../SUMMARY.md) | [Unit 7 ➡️](unit-07-schedules.md)

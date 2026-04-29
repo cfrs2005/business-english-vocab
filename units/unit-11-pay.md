@@ -172,6 +172,51 @@
 6. I'm on the night ______ this week. → **shift**
 7. My annual ______ is $50,000. → **salary**
 
+
+## 🔗 Collocations (High Frequency)
+
+| Collocation | Meaning | Example |
+|---|---|---|
+| minimum wage | 最低工资 | Minimum wage standards vary by region. |
+| overtime pay | 加班费 | Overtime pay applies after 40 hours. |
+| commission structure | 提成结构 | The commission structure is performance-based. |
+| pay review | 薪资评估 | My annual pay review is next month. |
+| performance metrics | 绩效指标 | Bonus depends on performance metrics. |
+| double pay | 双倍薪资 | Holiday shifts may qualify for double pay. |
+
+## 🎚 Register (Tone Ladder)
+
+| Direct | Neutral Business | More Polite |
+|---|---|---|
+| I need more money. | I'd like to discuss compensation. | I'd appreciate a conversation about compensation adjustment. |
+| This is unfair pay. | The pay level seems below market. | The current pay appears below market benchmarks. |
+| Pay me overtime. | Could we confirm overtime policy? | Could we review overtime policy and payment timeline? |
+
+## 🩺 Error Clinic
+
+- Salary talk timing:
+  - Link request to role scope, results, and market data.
+- Emotional language:
+  - Replace `unfair` with evidence-based phrasing.
+- Policy misunderstanding:
+  - Confirm whether overtime is paid, compensated, or not applicable.
+
+## ✍️ Mini Task (Output)
+
+Write a 6-line compensation discussion request:
+
+1. appreciation,
+2. performance evidence,
+3. market reference,
+4. request for meeting,
+5. respectful close.
+
+## ✅ Checkpoint
+
+- I can discuss pay with professionalism.
+- I can use data, not emotion.
+- I can ask for clarification on overtime and commission.
+
 ---
 
 [⬅️ Unit 10](unit-10-prices.md) | [返回目录](../SUMMARY.md) | [Unit 12 ➡️](unit-12-jobs.md)

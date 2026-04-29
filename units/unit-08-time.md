@@ -163,6 +163,50 @@
 6. She's preparing a ______ for the client. → **presentation**
 7. First ______ are very important in business. → **impressions**
 
+
+## 🔗 Collocations (High Frequency)
+
+| Collocation | Meaning | Example |
+|---|---|---|
+| confirm a presentation | 确认演示安排 | Please confirm the presentation time. |
+| set up the boardroom | 布置会议室 | We need to set up the boardroom early. |
+| practice the talk | 练习演讲 | She practiced the talk twice. |
+| take a coffee break | 休息一下 | Let's take a short coffee break. |
+| stay on time | 按时推进 | We should stay on time for each section. |
+| allocate buffer time | 预留缓冲时间 | Allocate buffer time for Q and A. |
+
+## 🎚 Register (Tone Ladder)
+
+| Direct | Neutral Business | More Polite |
+|---|---|---|
+| We are late. | We are running behind schedule. | We are slightly behind schedule; let's adjust quickly. |
+| Start now. | Let's begin the session now. | Shall we begin the session now? |
+| Take a break. | Let's take a short break. | Would a five-minute break work for everyone? |
+
+## 🩺 Error Clinic
+
+- `on time` vs `in time`:
+  - `on time` means punctual; `in time` means before it is too late.
+- Meeting pacing:
+  - Avoid spending half the meeting on opening remarks.
+- Break language:
+  - Use clear duration: `five-minute break`.
+
+## ✍️ Mini Task (Output)
+
+Create a 30-minute meeting run sheet:
+
+1. opening,
+2. key agenda blocks,
+3. break/no-break decision,
+4. close and next actions.
+
+## ✅ Checkpoint
+
+- I can control meeting pace.
+- I can use precise time expressions.
+- I can manage presentation flow professionally.
+
 ---
 
 [⬅️ Unit 7](unit-07-schedules.md) | [返回目录](../SUMMARY.md) | [Unit 9 ➡️](unit-09-days-off.md)

@@ -155,6 +155,50 @@
 6. Being ______ helps you manage your time better. → **organized**
 7. Did you add this task to your ______? → **to-do list**
 
+
+## 🔗 Collocations (High Frequency)
+
+| Collocation | Meaning | Example |
+|---|---|---|
+| schedule a meeting | 安排会议 | Please schedule a meeting for Thursday. |
+| set priorities | 设定优先级 | We need to set priorities this week. |
+| meet the deadline | 赶上截止日期 | The team met the deadline. |
+| reschedule the appointment | 重新安排预约 | We need to reschedule the appointment. |
+| confirm the time | 确认时间 | I will confirm the time by email. |
+| update the planner | 更新计划表 | Update the planner before lunch. |
+
+## 🎚 Register (Tone Ladder)
+
+| Direct | Neutral Business | More Polite |
+|---|---|---|
+| Move it. | Let's reschedule this item. | Could we reschedule this item to Friday? |
+| Do it first. | Please prioritize this task. | Would you prioritize this task due to client impact? |
+| Tell me the time. | Please confirm the meeting time. | Could you kindly confirm the meeting time? |
+
+## 🩺 Error Clinic
+
+- `deadline` phrasing:
+  - Use `by Friday`, not `until Friday` when meaning final due date.
+- `reschedule` object:
+  - Reschedule `a meeting/appointment`, not `reschedule to me`.
+- Calendar precision:
+  - Always include timezone for international meetings.
+
+## ✍️ Mini Task (Output)
+
+Draft a short scheduling email (5 lines):
+
+1. state the change,
+2. propose two time slots,
+3. confirm timezone,
+4. ask for confirmation.
+
+## ✅ Checkpoint
+
+- I can negotiate time clearly.
+- I can prioritize under pressure.
+- I can confirm schedule details accurately.
+
 ---
 
 [⬅️ Unit 6](unit-06-numbers.md) | [返回目录](../SUMMARY.md) | [Unit 8 ➡️](unit-08-time.md)

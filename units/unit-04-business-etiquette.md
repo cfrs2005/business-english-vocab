@@ -156,6 +156,54 @@
 6. Our final ______ is Tokyo. → **destination**
 7. Be careful not to ______ when ending a conversation. → **hurt feelings**
 
+
+## 🔗 Collocations (High Frequency)
+
+| Collocation | Meaning | Example |
+|---|---|---|
+| business etiquette | 商务礼仪 | Business etiquette matters in global teams. |
+| end a conversation politely | 礼貌结束对话 | She ended the conversation politely. |
+| hurt feelings | 伤害感情 | Direct comments may hurt feelings. |
+| workplace norms | 职场规范 | Learn workplace norms before your first day. |
+| respectful tone | 尊重语气 | Keep a respectful tone in feedback. |
+| cultural sensitivity | 文化敏感度 | Cultural sensitivity reduces conflict. |
+
+## 🎚 Register (Tone Ladder)
+
+| Direct | Neutral Business | More Polite |
+|---|---|---|
+| I need to go. | I have to step away now. | I should let you go, but this was very helpful. |
+| You are wrong. | I see this differently. | I may have a different perspective. |
+| Stop talking about this. | Let's pause this topic. | Perhaps we can revisit this at a better time. |
+
+## 🩺 Error Clinic
+
+- Over-direct close:
+  - Better than *I am done. Bye.* -> *Thank you for your time. I look forward to following up.*
+- Feedback phrasing:
+  - Replace blame tone with behavior-focused language.
+- Cross-cultural risk:
+  - Humor and irony may not transfer well in formal settings.
+
+## ✍️ Mini Task (Output)
+
+Write a 5-line closing for a difficult conversation:
+
+1. acknowledge the other side,
+2. summarize one agreed point,
+3. propose next step,
+4. close politely.
+
+Starter line:
+
+> Thank you for the candid discussion. We agree on the timeline and will confirm ownership by email.
+
+## ✅ Checkpoint
+
+- I can disagree without sounding rude.
+- I can close conversations professionally.
+- I can adapt tone to cross-cultural settings.
+
 ---
 
 [⬅️ Unit 3](unit-03-small-talk.md) | [返回目录](../SUMMARY.md) | [Unit 5 ➡️](unit-05-directions.md)

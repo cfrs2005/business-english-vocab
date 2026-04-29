@@ -172,6 +172,51 @@
 6. The company made a good ______ this year. → **profit**
 7. ______ takes about 5 days. → **Delivery**
 
+
+## 🔗 Collocations (High Frequency)
+
+| Collocation | Meaning | Example |
+|---|---|---|
+| price quote | 报价 | We sent the price quote this morning. |
+| fair price | 公平价格 | We aim to offer a fair price and stable service. |
+| high value | 高价值 | This package provides high value for mid-size teams. |
+| competitor pricing | 竞品定价 | Competitor pricing has shifted this quarter. |
+| new product line | 新产品线 | The new product line launches in June. |
+| tax-inclusive price | 含税价格 | Please confirm whether the quote is tax-inclusive. |
+
+## 🎚 Register (Tone Ladder)
+
+| Direct | Neutral Business | More Polite |
+|---|---|---|
+| Too expensive. | The price is above our budget. | The price is currently above our budget range. |
+| Give me a discount. | Could you revise the quote? | Could you kindly revise the quote and share options? |
+| Your competitor is cheaper. | Competitor pricing appears lower. | We noticed lower competitor pricing; could we review value alignment? |
+
+## 🩺 Error Clinic
+
+- Price vs value:
+  - Avoid focusing only on unit price; include service scope and quality.
+- Tax confusion:
+  - Clarify net vs gross price in writing.
+- Discount request style:
+  - Ask for options, not demands.
+
+## ✍️ Mini Task (Output)
+
+Draft a negotiation email in 5 lines:
+
+1. thank for quote,
+2. mention budget constraint,
+3. ask for two alternatives,
+4. confirm tax and delivery terms,
+5. close positively.
+
+## ✅ Checkpoint
+
+- I can discuss price without sounding aggressive.
+- I can connect pricing to value and scope.
+- I can ask for revisions professionally.
+
 ---
 
 [⬅️ Unit 9](unit-09-days-off.md) | [返回目录](../SUMMARY.md) | [Unit 11 ➡️](unit-11-pay.md)

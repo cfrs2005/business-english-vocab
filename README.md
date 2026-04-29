@@ -33,12 +33,16 @@ Each upgraded unit follows a layered path:
 ## Review Hubs
 
 - [Review Hub · Unit 1-3](/reviews/review-01-03.md)
+- [Review Hub · Unit 4-6](/reviews/review-04-06.md)
+- [Review Hub · Unit 7-9](/reviews/review-07-09.md)
+- [Review Hub · Unit 10-12](/reviews/review-10-12.md)
+- [Review Hub · Unit 13-15](/reviews/review-13-15.md)
 
 ## Current Upgrade Coverage
 
 - UI theme: upgraded globally in `index.html`
-- Unit structure V2: Unit 1, Unit 2, Unit 3
-- Next recommended batch: Unit 4-6
+- Unit structure V2: Unit 1-15 complete
+- Review system: 5 review hubs connected in navigation
 
 ## How to Use
 

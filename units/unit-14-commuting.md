@@ -157,6 +157,50 @@
 6. The subway is too ______ during rush hour. → **crowded**
 7. Leave early to ______ the traffic. → **avoid**
 
+
+## 🔗 Collocations (High Frequency)
+
+| Collocation | Meaning | Example |
+|---|---|---|
+| daily commute | 每日通勤 | My daily commute takes 45 minutes. |
+| catch up on reading | 补读内容 | I catch up on reading during commute. |
+| make good use of time | 好好利用时间 | She makes good use of commute time. |
+| plan out the day | 规划一天 | I plan out the day on the subway. |
+| stare out the window | 发呆看窗外 | Sometimes I just stare out the window to reset. |
+| commute options | 通勤方案 | We compared commute options before moving. |
+
+## 🎚 Register (Tone Ladder)
+
+| Direct | Neutral Business | More Polite |
+|---|---|---|
+| My commute is terrible. | My commute is quite long. | My commute is relatively long, so I optimize time blocks. |
+| I waste time on the train. | I usually spend train time passively. | I am trying to use train time more productively. |
+| I cannot come early. | Early arrival is difficult due to commute constraints. | Early arrival may be challenging given commute constraints. |
+
+## 🩺 Error Clinic
+
+- `commute` usage:
+  - `commute` can be noun or verb; keep sentence structure clear.
+- Productivity claims:
+  - Be specific: reading, planning, language review, inbox triage.
+- Time planning:
+  - Account for delays and transfer risk.
+
+## ✍️ Mini Task (Output)
+
+Create a 5-line commute productivity plan:
+
+1. morning block,
+2. evening block,
+3. one backup for delays,
+4. one stress-reduction habit.
+
+## ✅ Checkpoint
+
+- I can discuss commuting impact professionally.
+- I can turn commute into learning time.
+- I can explain constraints without sounding negative.
+
 ---
 
 [⬅️ Unit 13](unit-13-employment.md) | [返回目录](../SUMMARY.md) | [Unit 15 ➡️](unit-15-requirements.md)

@@ -154,6 +154,51 @@
 6. Don't let your absence disrupt the ______. → **workflow**
 7. Everyone needs some ______ to recharge. → **time off**
 
+
+## 🔗 Collocations (High Frequency)
+
+| Collocation | Meaning | Example |
+|---|---|---|
+| request time off | 申请请假 | I would like to request time off next week. |
+| vacation policy | 假期政策 | Please review the vacation policy first. |
+| public holiday | 公共假日 | Friday is a public holiday in our region. |
+| notify your supervisor | 通知主管 | Notify your supervisor in advance. |
+| leave balance | 假期余额 | Check your leave balance before submitting. |
+| coverage plan | 工作覆盖计划 | Include a coverage plan in your request. |
+
+## 🎚 Register (Tone Ladder)
+
+| Direct | Neutral Business | More Polite |
+|---|---|---|
+| I will be off tomorrow. | I would like to request tomorrow off. | May I request tomorrow off for personal reasons? |
+| Approve this now. | Please review this leave request. | Could you please review and approve this leave request? |
+| I cannot work. | I am unavailable on that date. | I will be unavailable on that date and have arranged coverage. |
+
+## 🩺 Error Clinic
+
+- Leave request timing:
+  - Last-minute requests without context reduce approval chance.
+- Reason detail:
+  - Keep it professional; no need to overshare private details.
+- Handover gap:
+  - Always mention who covers urgent tasks.
+
+## ✍️ Mini Task (Output)
+
+Write a 6-line leave request message:
+
+1. date range,
+2. reason (professional),
+3. coverage owner,
+4. urgent contact method,
+5. polite close.
+
+## ✅ Checkpoint
+
+- I can request leave clearly and respectfully.
+- I can align with company policy language.
+- I can protect team continuity while absent.
+
 ---
 
 [⬅️ Unit 8](unit-08-time.md) | [返回目录](../SUMMARY.md) | [Unit 10 ➡️](unit-10-prices.md)

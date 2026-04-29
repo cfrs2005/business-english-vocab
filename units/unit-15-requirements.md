@@ -213,6 +213,50 @@
 3. **听力训练** — 在 YouTube 搜索 "Business English" 验证发音
 4. **进阶学习** — 挑战 Business English Book 2
 
+
+## 🔗 Collocations (High Frequency)
+
+| Collocation | Meaning | Example |
+|---|---|---|
+| job qualifications | 岗位资质 | The posting lists clear job qualifications. |
+| skilled labor | 技术工种 | Skilled labor is in high demand. |
+| unskilled position | 非技术岗位 | This is an entry-level unskilled position. |
+| research experience | 研究经验 | Research experience is preferred. |
+| laboratory safety | 实验室安全 | Laboratory safety training is mandatory. |
+| maintenance skills | 维护技能 | Maintenance skills are required for this role. |
+
+## 🎚 Register (Tone Ladder)
+
+| Direct | Neutral Business | More Polite |
+|---|---|---|
+| I do not have this skill. | I have limited experience in this area. | I have limited experience in this area but a strong learning plan. |
+| You need this certificate. | This role requires a certificate. | This role typically requires certification before onboarding. |
+| I can do everything. | I meet most listed requirements. | I meet most requirements and can quickly close remaining gaps. |
+
+## 🩺 Error Clinic
+
+- Overclaiming:
+  - Avoid `expert in everything`; map claims to evidence.
+- Requirement reading:
+  - Separate `must-have` from `nice-to-have`.
+- Skills language:
+  - Use measurable phrasing: years, projects, tools, outcomes.
+
+## ✍️ Mini Task (Output)
+
+Write a 6-line requirement-fit statement:
+
+1. role target,
+2. three matching qualifications,
+3. one gap,
+4. your plan to close the gap.
+
+## ✅ Checkpoint
+
+- I can analyze job requirements systematically.
+- I can position strengths with evidence.
+- I can address skill gaps with a clear plan.
+
 ---
 
 [⬅️ Unit 14](unit-14-commuting.md) | [返回目录](../SUMMARY.md)
