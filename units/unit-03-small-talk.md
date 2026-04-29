@@ -158,6 +158,55 @@
 6. The ______ gave us great advice on our strategy. → **consultant**
 7. Where is your ______? — I'm from Shanghai. → **hometown**
 
+
+## 🔗 Collocations (High Frequency)
+
+| Collocation | Meaning | Example |
+|---|---|---|
+| make small talk | 进行闲聊 | We made small talk before the workshop. |
+| safe topics | 安全话题 | Weather remains one of the safest topics. |
+| avoid personal topics | 避免个人敏感话题 | Avoid personal topics with new clients. |
+| bring up a topic | 提出话题 | She brought up travel plans. |
+| conversation flow | 对话流畅度 | Use open questions to keep conversation flow. |
+| discuss project updates | 讨论项目更新 | We discussed project updates after lunch. |
+
+## 🎚 Register (Tone Ladder)
+
+| Direct | Neutral Business | More Polite |
+|---|---|---|
+| Where are you from? | Which city are you based in? | If you don't mind me asking, where are you currently based? |
+| Are you married? | Do you have family nearby? | (Skip this in first meeting) |
+| Let's talk business now. | Shall we move to the agenda? | Would this be a good time to move to the agenda? |
+
+## 🩺 Error Clinic
+
+- `discuss` usage:
+  - Wrong: *Let's discuss about pricing.*
+  - Right: *Let's discuss pricing.*
+- `avoid` grammar:
+  - Wrong: *avoid to ask personal questions.*
+  - Right: *avoid asking personal questions.*
+- Topic risk:
+  - First meetings: avoid religion, politics, salary, marital status unless the other side opens it.
+
+## ✍️ Mini Task (Output)
+
+Write a short 6-turn dialogue between you and a new client:
+
+1. 2 turns of safe small talk,
+2. 2 turns discovering common interest,
+3. 2 turns transitioning to meeting agenda.
+
+Useful transition line:
+
+> I enjoyed hearing about that. If it works for you, we can move to the agenda for today.
+
+## ✅ Checkpoint
+
+- I can select safe topics quickly.
+- I can keep tone warm but professional.
+- I can transition from social talk to business naturally.
+
 ---
 
 [⬅️ Unit 2](unit-02-introductions.md) | [返回目录](../SUMMARY.md) | [Unit 4 ➡️](unit-04-business-etiquette.md)

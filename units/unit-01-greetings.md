@@ -157,6 +157,56 @@
 6. A "hello" or "hi" is a type of ______. → **greeting**
 7. What is your ______? — I am Chinese. → **nationality**
 
+
+## 🔗 Collocations (High Frequency)
+
+| Collocation | Meaning | Example |
+|---|---|---|
+| business etiquette | 商务礼仪 | We train new hires in business etiquette. |
+| greet a client | 问候客户 | Please greet the client at reception. |
+| shake hands firmly | 有力握手 | In the US, you should shake hands firmly. |
+| polite greeting | 礼貌问候 | Start with a polite greeting in every email. |
+| local customs | 当地习俗 | Learn local customs before overseas travel. |
+| first impression | 第一印象 | A confident greeting shapes first impression. |
+
+## 🎚 Register (Tone Ladder)
+
+| Direct | Neutral Business | More Polite |
+|---|---|---|
+| Hi. | Hello, nice to meet you. | It is a pleasure to meet you. |
+| Who are you? | May I have your name? | May I ask how you prefer to be addressed? |
+| Sit down. | Please have a seat. | Please feel free to have a seat. |
+
+## 🩺 Error Clinic
+
+- `advise` (v.) vs `advice` (n.):
+  - Wrong: *Thank you for your advise.*
+  - Right: *Thank you for your advice.*
+- `shake hand` vs `shake hands`:
+  - Wrong: *We shake hand when we meet.*
+  - Right: *We shake hands when we meet.*
+- Over-literal greeting:
+  - Better replace *How old are you?* with *How is your day going?* in first meeting.
+
+## ✍️ Mini Task (Output)
+
+Write a 4-line opening at a first business meeting:
+
+1. Start with a polite greeting.
+2. Introduce your role and company.
+3. Mention one cross-cultural courtesy.
+4. End with a collaborative sentence.
+
+Suggested opener:
+
+> Hello Ms. Rivera, it is a pleasure to meet you. I am Toy from the operations team at Aurora Logistics. I understand greeting customs differ across regions, so please let me know your preference. I look forward to working with you.
+
+## ✅ Checkpoint
+
+- I can choose greeting style by context (first meeting / follow-up).
+- I can avoid culture-sensitive mistakes.
+- I can write a professional 4-line opening without translation.
+
 ---
 
 [⬅️ 返回目录](../SUMMARY.md) | [下一课 Unit 2 →](unit-02-introductions.md)

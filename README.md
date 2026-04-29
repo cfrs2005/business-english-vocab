@@ -1,57 +1,58 @@
-# 📚 Business English Book 1 — 词汇精学手册
+# Business English Vocabulary Studio
 
-> **Career Paths: Business English — Book 1** 全本 15 个 Unit 核心词汇深度学习指南
+> A warm, human-centered learning handbook based on *Career Paths: Business English — Book 1*.
 
----
+## What This Project Delivers
 
-## 🎯 本书目标
+- 15 units of scenario-based business vocabulary
+- 370+ core words and phrases
+- IPA + Chinese pronunciation aid (for fast onboarding)
+- structured output tasks, not only memorization
 
-帮助零基础或初级英语学习者，通过 **系统化、场景化** 的方式掌握商务英语最核心的 **370+ 词汇**。
+## Learning Design (V2)
 
-每个 Unit 围绕一个真实商务场景展开，你将学到：
+Each upgraded unit follows a layered path:
 
-- ✅ **精准含义** — 不是泛泛的字典解释，而是在商务语境中的实际用法
-- ✅ **中文谐音** — 为初学者扫清发音障碍的辅助标注
-- ✅ **词性标注** — 动词、名词、形容词一目了然
-- ✅ **场景例句** — 每个单词配有贴近工作的真实例句
-- ✅ **学习提示** — 高频易混词、搭配用法、文化差异提醒
+1. `Core Vocabulary`: meaning, IPA, usage context
+2. `Focus Notes`: key contrasts and usage warnings
+3. `Collocations`: high-frequency business pairings
+4. `Register`: direct vs neutral vs polite tone ladder
+5. `Error Clinic`: common China-learner mistakes
+6. `Mini Task`: short output writing or speaking task
+7. `Checkpoint`: self-evaluation for retention
 
----
+## Style Direction
 
-## 📖 如何使用
+- Background: warm paper tone `#F3F0E9`
+- Main colors: terracotta `#D67052`, mustard `#F0B857`
+- Accent: deep navy
+- Typography: Serif heading + Sans-serif body
+- Visuals: restrained organic black line art on terracotta blocks
+- Charts/Tables: minimal, flat, comparison-first
 
-| 步骤 | 做什么 | 为什么 |
-|------|--------|--------|
-| **1. 浏览** | 先快速扫一遍 Unit 词表 | 建立整体印象 |
-| **2. 精读** | 逐词阅读含义 + 例句 | 理解语境用法 |
-| **3. 跟读** | 参考中文谐音大声朗读 | 训练肌肉记忆 |
-| **4. 复习** | 利用 Unit 末尾的自测区 | 巩固长期记忆 |
-| **5. 输出** | 用学到的词造句或写邮件 | 从认知转化为能力 |
+## Review Hubs
 
----
+- [Review Hub · Unit 1-3](/reviews/review-01-03.md)
 
-## 🗂️ 内容概览
+## Current Upgrade Coverage
 
-本书按照原教材 15 个 Unit 的主题顺序编排：
+- UI theme: upgraded globally in `index.html`
+- Unit structure V2: Unit 1, Unit 2, Unit 3
+- Next recommended batch: Unit 4-6
 
-| 模块 | 单元 | 主题 | 核心能力 |
-|------|------|------|----------|
-| **社交基础** | Unit 1-4 | 问候·介绍·闲聊·礼仪 | 建立商务关系 |
-| **办公实务** | Unit 5-8 | 方向·数字·日程·时间 | 日常办公沟通 |
-| **制度规范** | Unit 9-11 | 假期·价格·薪资 | 职场制度理解 |
-| **职业发展** | Unit 12-15 | 岗位·雇佣·通勤·要求 | 职业规划认知 |
+## How to Use
 
----
+1. Read one unit per day (20-30 min).
+2. Complete `Mini Task` in writing.
+3. Revisit the corresponding `Review Hub` every 3 units.
+4. Track weak collocations and register errors.
 
-## ⚠️ 发音说明
+## Build/Run
 
-本书中的「中文谐音」标注仅作为 **入门辅助**，帮你快速建立发音直觉。
+This project is static and Docsify-based.
 
-随着学习深入，建议逐步过渡到：
-1. 国际音标（IPA）
-2. 在线词典的真人发音（推荐 [Cambridge Dictionary](https://dictionary.cambridge.org/)）
-3. 跟读英语播客或商务英语视频
+```bash
+npx docsify-cli serve .
+```
 
----
-
-*基于 Career Paths: Business English — Book 1 全本深度提取*
+Then open `http://localhost:3000`.

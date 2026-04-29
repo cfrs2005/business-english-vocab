@@ -149,6 +149,54 @@
 6. Don't let anyone feel ______ during the party. → **left out**
 7. She is my ______ from the marketing team. → **colleague**
 
+
+## 🔗 Collocations (High Frequency)
+
+| Collocation | Meaning | Example |
+|---|---|---|
+| make introductions | 做介绍 | Let me make the introductions. |
+| introduce A to B | 把A介绍给B | I would like to introduce Jane to Mr. Chen. |
+| shared interests | 共同兴趣 | Shared interests make conversation easier. |
+| steer the conversation | 引导对话 | She can steer the conversation naturally. |
+| feel left out | 感到被忽视 | No guest should feel left out. |
+| build relationships | 建立关系 | Good introductions build relationships fast. |
+
+## 🎚 Register (Tone Ladder)
+
+| Direct | Neutral Business | More Polite |
+|---|---|---|
+| This is Tom. | I'd like to introduce Tom from finance. | May I introduce Tom, our finance lead? |
+| Talk to her. | You may want to speak with her. | You might find it helpful to connect with her. |
+| Join us. | Please join our discussion. | Please feel free to join us if you are interested. |
+
+## 🩺 Error Clinic
+
+- `introduce` structure:
+  - Wrong: *Introduce me with her.*
+  - Right: *Introduce me to her.*
+- Missing social bridge:
+  - Better than name-only intro: add one common interest or project context.
+- `occupation` overuse in spoken English:
+  - In conversation, prefer `What do you do?` over `What is your occupation?`.
+
+## ✍️ Mini Task (Output)
+
+Scenario: You are hosting a small client dinner. Write a 5-line spoken introduction that includes:
+
+1. two names and roles,
+2. one common interest,
+3. one transition question to keep everyone included.
+
+Suggested structure:
+
+> Mr. Patel, may I introduce Lina, our product analyst. Lina, this is Mr. Patel from NorthBridge Capital. You both follow supply-chain automation trends. Lina just finished a study on regional logistics. Mr. Patel, would you like to hear one key insight?
+
+## ✅ Checkpoint
+
+- I can introduce two people with role + context.
+- I can keep conversation inclusive.
+- I can shift from introduction to meaningful discussion.
+
 ---
 
 [⬅️ Unit 1](unit-01-greetings.md) | [返回目录](../SUMMARY.md) | [Unit 3 ➡️](unit-03-small-talk.md)
